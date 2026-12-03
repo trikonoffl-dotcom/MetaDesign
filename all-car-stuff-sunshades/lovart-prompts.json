@@ -1,0 +1,41 @@
+{
+  "project": "All Car Stuff – Sunshades flyer (4:5, 1080x1350)",
+  "how_to_use": "Generate ONE of the hero options below. Save it as assets/hero.jpg (exactly that name) and run `node render.js 2`. The real website product shots are already placed on the right side of the hero, so keep the right 45% of the image clean and bright.",
+  "assets": [
+    {
+      "id": "hero_A_exterior",
+      "recommended": true,
+      "file_name": "hero.jpg",
+      "size": { "width": 2160, "height": 1040, "aspect_ratio": "27:13" },
+      "prompt": "Photorealistic automotive lifestyle photograph. A modern dual-cab ute in pearl white parked on a clean light concrete driveway on a hot, cloudless Australian summer midday. Three-quarter front view, vehicle placed in the LEFT 55% of the frame, slightly cropped at the left edge. A silver reflective custom-fit windscreen sunshade is fitted neatly inside the front windscreen, reflecting the bright sunlight. Strong sun with a soft warm lens glow in the upper right of the frame. The RIGHT 45% of the image is open, bright, soft pale-blue sky with gentle haze and nothing else, intentionally empty for product overlay. Light, airy, high-key colour grade, cool blues with subtle warm sunlight, crisp reflections on paint, soft natural shadows under the car. Shot on a full-frame camera, 35mm lens, f/4, eye level. Top 10% and bottom 15% of the image gently fade to near-white.",
+      "negative_prompt": "logos, badges, brand names, number plates with text, readable text, watermark, people, harsh vignette, dark moody grade, night, clouds covering sun, cluttered background, trees in front of car, distorted wheels, warped windscreen, cartoon, CGI look, oversaturated orange",
+      "style": "photorealistic, commercial automotive advertising, high-key, clean",
+      "lighting": "hard midday sun from upper right, soft fill, warm glow",
+      "camera": { "lens": "35mm", "aperture": "f/4", "angle": "eye level, three-quarter front" },
+      "color_palette": ["#FFFFFF", "#E6F4FD", "#BFE4FB", "#1353B8", "#FFE296"],
+      "composition_notes": "Subject left, negative space right, horizon low, fades at top and bottom so it blends into a white flyer."
+    },
+    {
+      "id": "hero_B_interior",
+      "recommended": false,
+      "file_name": "hero.jpg",
+      "size": { "width": 2160, "height": 1040, "aspect_ratio": "27:13" },
+      "prompt": "Photorealistic interior car photograph from the rear-centre seat looking forward. Clean black leather front seats and a dark dashboard on the LEFT 55% of the frame, a silver reflective custom-fit sunshade fitted across the windscreen, bright sunlight glowing around its edges and spilling softly onto the dashboard. Cabin looks cool, calm and protected. The RIGHT 45% of the frame is soft, out-of-focus bright window light in pale blue and white, intentionally clean for product overlay. High-key, airy, premium automotive advertising look, shallow depth of field, crisp detail on the sunshade texture. Top and bottom edges fade gently to near-white.",
+      "negative_prompt": "logos, steering wheel badge, readable text, watermark, people, hands, clutter, dark gloomy cabin, harsh vignette, warped seats, distorted dashboard, cartoon, CGI look",
+      "style": "photorealistic, premium automotive interior, high-key",
+      "lighting": "bright backlight from windscreen, soft bounce inside cabin",
+      "camera": { "lens": "24mm", "aperture": "f/2.8", "angle": "rear-centre seat, slightly elevated" },
+      "color_palette": ["#FFFFFF", "#E6F4FD", "#141D3D", "#1353B8", "#C9CED6"]
+    },
+    {
+      "id": "optional_sun_flare_overlay",
+      "recommended": false,
+      "file_name": "sun-flare.png",
+      "size": { "width": 1200, "height": 1200, "aspect_ratio": "1:1" },
+      "prompt": "Isolated soft warm sun glow and subtle lens flare on a pure black background, golden-white core fading to transparent warm amber, a few faint hexagonal flare ghosts, gentle and elegant, for use as a screen-blend overlay.",
+      "negative_prompt": "objects, landscape, text, hard rainbow streaks, heavy anamorphic lines",
+      "style": "photographic light overlay",
+      "usage": "Optional. Place over the hero top-right with blend mode 'screen' at 60–80% opacity."
+    }
+  ]
+}

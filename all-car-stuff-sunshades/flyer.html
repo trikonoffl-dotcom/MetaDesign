@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All Car Stuff Sunshades</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1353b8;        /* banner / button */
+    --blue-deep:#0e3f93;   /* logo tab */
+    --blue-bright:#0a80e4; /* corner swoosh */
+    --sky:#8fd3fb;         /* light swoosh */
+    --navy:#141d3d;        /* headline text */
+    --ink:#2b3a5c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#fff}
+  .flyer{
+    position:relative;width:1080px;height:1350px;overflow:hidden;
+    background:#fff;font-family:'Poppins',sans-serif;color:var(--navy);
+  }
+
+  /* ---------- corner swooshes ---------- */
+  .swoosh{position:absolute;pointer-events:none}
+  .swoosh.tl{top:-10px;left:-10px;width:360px;height:260px}
+  .swoosh.br{bottom:-10px;right:-10px;width:420px;height:230px}
+  .swoosh.bl{bottom:-10px;left:-10px;width:300px;height:150px}
+
+  /* ---------- logo tab ---------- */
+  .logo-tab{
+    position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:430px;height:142px;background:var(--blue-deep);
+    border-radius:0 0 10px 10px;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 24px -12px rgba(14,63,147,.55);
+  }
+  .logo-tab img{width:350px;display:block}
+
+  /* ---------- headline ---------- */
+  .kicker{
+    position:absolute;top:176px;left:0;right:0;text-align:center;
+    font-weight:700;font-size:37px;line-height:1.22;letter-spacing:-.4px;
+  }
+  .banner-wrap{position:absolute;top:290px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:14px}
+  .banner{
+    position:relative;padding:4px 70px 10px;transform:skewX(-14deg);
+    background:linear-gradient(100deg,#0d3f97 0%,#1559c4 55%,#1d6be0 100%);
+    border-radius:4px;box-shadow:0 14px 26px -14px rgba(13,63,151,.75);
+  }
+  .banner::after{ /* thin highlight under-line like the reference */
+    content:"";position:absolute;left:18px;right:18px;bottom:5px;height:3px;background:rgba(255,255,255,.18);border-radius:2px
+  }
+  .banner span{
+    display:block;transform:skewX(14deg);color:#fff;font-weight:900;font-style:italic;
+    font-size:104px;line-height:1.12;letter-spacing:-1px;text-shadow:0 3px 0 rgba(0,0,0,.12);
+  }
+  .slash{width:14px;height:112px;background:var(--blue);transform:skewX(-14deg);border-radius:2px}
+  .slash.thin{width:7px;margin-left:-6px;opacity:.55}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:absolute;top:440px;left:0;width:1080px;height:520px;
+    background:
+      radial-gradient(circle at 80% 22%, rgba(255,247,214,1) 0 5%, rgba(255,226,150,.75) 11%, rgba(255,226,150,0) 34%),
+      linear-gradient(180deg,#bfe4fb 0%,#e6f4fd 55%,#f7fbff 100%);
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 70px,#000 400px,transparent 520px);
+            mask-image:linear-gradient(180deg,transparent 0,#000 70px,#000 400px,transparent 520px);
+  }
+  .hero img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+  .hero img[data-missing]{display:none}
+
+  /* ---------- real product shots (from allcarstuff.com.au) ---------- */
+  .products{position:absolute;left:0;top:0;width:1080px;height:1350px;pointer-events:none}
+  .prod{position:absolute;display:block;filter:drop-shadow(0 26px 22px rgba(10,30,70,.28)) drop-shadow(0 4px 5px rgba(10,30,70,.25))}
+  .prod.black{width:400px;left:620px;top:612px;transform:rotate(8deg)}
+  .prod.silver{width:480px;left:520px;top:712px;transform:rotate(-5deg)}
+  .tag{
+    position:absolute;left:880px;top:700px;transform:rotate(6deg);
+    background:#fff;color:var(--blue-deep);font-weight:700;font-size:15px;letter-spacing:1.6px;text-transform:uppercase;
+    padding:8px 14px;border-radius:30px;box-shadow:0 8px 18px -8px rgba(10,30,70,.45);border:2px solid var(--blue);
+  }
+
+  /* ---------- benefits ---------- */
+  .benefits{
+    position:absolute;left:74px;top:1018px;width:940px;
+    display:grid;grid-template-columns:1fr 1fr;row-gap:26px;column-gap:40px;
+  }
+  .benefit{display:flex;align-items:center;gap:16px;font-weight:600;font-size:29px;color:var(--ink);letter-spacing:-.2px;white-space:nowrap}
+  .check{width:34px;height:34px;flex:none;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 4px 10px -4px rgba(19,83,184,.8)}
+  .check svg{width:18px;height:18px}
+
+  .rule{position:absolute;left:74px;right:74px;top:1162px;height:2px;background:linear-gradient(90deg,transparent,#d7e3f3 15%,#d7e3f3 85%,transparent)}
+
+  /* ---------- CTA ---------- */
+  .cta{position:absolute;top:1196px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:26px}
+  .btn{
+    display:flex;align-items:center;gap:14px;background:var(--blue);color:#fff;
+    font-weight:800;font-size:31px;letter-spacing:.5px;text-transform:uppercase;
+    padding:17px 26px 17px 40px;border-radius:60px;box-shadow:0 14px 26px -12px rgba(19,83,184,.9);
+  }
+  .btn .arrow{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center}
+  .btn .arrow svg{width:22px;height:22px}
+  .url{font-weight:600;font-size:23px;color:var(--ink);letter-spacing:.3px}
+  .url b{color:var(--blue);font-weight:700}
+</style>
+</head>
+<body>
+<div class="flyer" id="flyer">
+
+  <!-- corner swooshes (echo the reference) -->
+  <svg class="swoosh tl" viewBox="0 0 360 260" fill="none">
+    <path d="M0 0H210C120 30 52 100 18 260H0Z" fill="#0a80e4"/>
+    <path d="M0 0H260C150 40 72 130 40 260H18C52 100 120 30 210 0Z" fill="#8fd3fb" opacity=".55"/>
+  </svg>
+  <svg class="swoosh br" viewBox="0 0 420 230" fill="none">
+    <path d="M420 230V40C330 150 200 205 30 230Z" fill="#8fd3fb" opacity=".55"/>
+    <path d="M420 230V95C345 175 240 215 120 230Z" fill="#0a80e4"/>
+  </svg>
+  <svg class="swoosh bl" viewBox="0 0 300 150" fill="none">
+    <path d="M0 150V60C70 120 170 145 300 150Z" fill="#dcedfb"/>
+  </svg>
+
+  <div class="logo-tab"><img src="assets/logo-white.png" alt="All Car Stuff"></div>
+
+  <div class="kicker">Keep your car cooler &amp; protect your interior<br>from direct sunlight with practical</div>
+
+  <div class="banner-wrap">
+    <div class="banner"><span>Sunshades</span></div>
+    <div class="slash"></div><div class="slash thin"></div>
+  </div>
+
+  <div class="hero"><img id="heroImg" src="assets/hero.jpg" alt="" onerror="this.setAttribute('data-missing','')"></div>
+
+  <div class="products">
+    <img class="prod black"  src="assets/sunshade-black.png"  alt="">
+    <img class="prod silver" src="assets/sunshade-silver.png" alt="">
+  </div>
+
+  <div class="benefits">
+    <div class="benefit"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Reduced Heat Buildup</div>
+    <div class="benefit"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Interior Sun Protection</div>
+    <div class="benefit"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Helps Minimise Fading</div>
+    <div class="benefit"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Improved Cabin Comfort</div>
+  </div>
+
+  <div class="rule"></div>
+
+  <div class="cta">
+    <div class="btn">Buy Now <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#1353b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    <div class="url">allcarstuff<b>.com.au</b></div>
+  </div>
+</div>
+</body>
+</html>
