@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>Trikon Christmas – artwork slices</title>
+<style>
+@font-face{font-family:B;src:url(fonts/berkshire.woff2)}
+*{margin:0;box-sizing:border-box}body{width:600px;background:#f6e9d6}
+section{position:relative;width:600px;overflow:hidden}img{position:absolute;display:block}
+.cut{font-family:B;font-weight:400;color:#fff4e3;text-align:center;position:absolute;left:0;width:100%;
+ text-shadow:0 1px 0 #e4cda9,0 2px 0 #cdb086,0 3px 1px rgba(50,0,5,.5),0 7px 9px rgba(50,0,5,.5)}
+.sh{filter:drop-shadow(0 3px 3px rgba(45,0,5,.45))}
+#hero{height:860px}
+#hero .fade{position:absolute;left:0;right:0;bottom:0;height:62px;background:linear-gradient(rgba(246,233,214,0),#f6e9d6 92%)}
+.foot{position:absolute;border-radius:50%;background:rgba(80,40,20,.42);filter:blur(7px)}
+#wish{height:300px;background:url(../assets/texture.jpg) 0 0/600px}
+#village{height:270px;background:url(../assets/texture.jpg) 0 -300px/600px}
+</style>
+<section id="hero">
+ <img src="../assets/hero-bg.jpg" style="left:0;top:0;width:600px">
+ <img src="../assets/orn3.png" class="sh" style="left:14px;top:-14px;width:58px">
+ <img src="../assets/orn4.png" class="sh" style="left:86px;top:-48px;width:56px">
+ <img src="../assets/orn7.png" class="sh" style="left:462px;top:-50px;width:56px">
+ <img src="../assets/orn1.png" class="sh" style="left:528px;top:-10px;width:62px">
+ <img src="../assets/lights.jpg" style="left:0;top:-14px;width:600px;mix-blend-mode:screen">
+ <img src="../assets/logo-white.png" style="left:212px;top:112px;width:176px">
+ <div class="cut" style="top:190px;font-size:76px;line-height:76px">Merry<br>Christmas</div>
+ <div class="fade"></div>
+ <div class="foot" style="left:88px;top:796px;width:190px;height:22px"></div>
+ <div class="foot" style="left:318px;top:786px;width:220px;height:24px"></div>
+ <img src="../assets/gifts.png" style="left:300px;top:626px;width:250px">
+ <img src="../assets/santa.png" class="sh" style="left:36px;top:410px;width:270px">
+</section>
+<section id="wish">
+ <svg class="sh" width="600" height="40" style="position:absolute;top:0;left:0"><path d="M0-5V20C90 40 170 6 300 18S500 36 600 14V-5Z" fill="#f6e9d6"/></svg>
+ <img src="../assets/branch.png" class="sh" style="left:-6px;top:4px;width:262px">
+ <img src="../assets/branch.png" class="sh" style="right:-6px;top:4px;width:262px;transform:scaleX(-1)">
+ <div class="cut" style="top:134px;font-size:54px;line-height:60px"><span style="font-size:32px">and a happy</span><br>New Year</div>
+</section>
+<section id="village">
+ <img src="../assets/sleigh.png" class="sh" style="left:120px;top:8px;width:360px">
+ <img src="../assets/village.png" style="left:0;bottom:-1px;width:600px">
+ <div style="position:absolute;left:0;right:0;bottom:0;height:22px;background:linear-gradient(rgba(241,224,194,0),#f1e0c2)"></div>
+</section>
