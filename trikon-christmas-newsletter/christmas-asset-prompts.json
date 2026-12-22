@@ -1,0 +1,157 @@
+{
+  "project": "Trikon Christmas greeting newsletter",
+  "final_width": "600px (artwork made at 2x or larger so it stays sharp)",
+  "audience": "All customers and partners",
+  "concept": "A red layered paper-cut Christmas scene. The round opening echoes the blue ring in the Trikon logo. Santa waves in front, lights and paper decorations hang from the top.",
+  "how_to_use": [
+    "Generate 02-santa.png first. If your tool accepts a reference image, use the Santa you like as the style reference for every other asset except 03 and 09.",
+    "Use each prompt as written; each one is complete on its own.",
+    "Use the listed aspect ratio. If the exact pixel size is not available, export the largest size offered.",
+    "Do not add any text or logo. Both are added in the layout.",
+    "Send the files back with the same file names."
+  ],
+  "already_have": [
+    "Trikon logo, white with blue ring (assets/logo-white.png)"
+  ],
+  "layout_top_to_bottom": [
+    "Logo with hanging lights and ornaments",
+    "Hero: background, moon, sleigh, Santa and greeting",
+    "Message to customers and partners, with corner branches and gifts",
+    "Sign-off from Trikon",
+    "Footer village"
+  ],
+  "draft_copy": {
+    "subject_line": "Merry Christmas from all of us at Trikon",
+    "headline": "Merry Christmas",
+    "message": "To our customers and partners: thank you for your trust and support this year. We wish you and your families a safe, joyful Christmas and a happy New Year.",
+    "sign_off": "Warm wishes, the Trikon team"
+  },
+  "assets": [
+    {
+      "order": 1,
+      "file_name": "01-hero-background.png",
+      "required": true,
+      "aspect_ratio": "4:5",
+      "size": {
+        "width": 2048,
+        "height": 2560
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Main hero scene behind Santa and the greeting",
+      "prompt": "Vertical Christmas scene seen through a deep paper-cut tunnel. Five to six large stacked sheets of red cardstock, each with a big circular opening, step inward from dark burgundy at the outer edges to brighter red near the centre. Through the opening, in the lower half, a quiet snowy landscape: rolling cream paper snow hills, small red and burgundy paper pine trees and three tiny cottages with warm glowing gold windows. A large plain cream paper moon sits in the centre of the opening. The top 30% of the image is plain dark red paper, calm and empty, for a logo and hanging lights. The bottom 15% is smooth, empty cream paper snow. No Santa, no people, no animals, no hanging objects. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, Santa, people, reindeer, sleigh, string lights, baubles"
+    },
+    {
+      "order": 2,
+      "file_name": "02-santa.png",
+      "required": true,
+      "aspect_ratio": "3:4",
+      "size": {
+        "width": 1920,
+        "height": 2560
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Hero character, standing in the snow in front of the background",
+      "prompt": "Full-body paper-cut Santa Claus standing and facing the viewer, one mittened hand raised in a friendly wave, the other holding a large red gift sack over his shoulder. Kind smiling face, rosy cheeks, big curled beard made from many overlapping layers of cream paper, red coat and hat with cream trim, dark burgundy belt and boots, gold buckle. Whole body visible from hat tip to boots. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. The subject is complete, fully inside the frame with clear space on every side, isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, cropped subject, cut-off edges, background scenery, floor, cast shadow on background, gradient background, extra fingers, extra limbs, duplicate Santa, scary face"
+    },
+    {
+      "order": 3,
+      "file_name": "03-hanging-lights.png",
+      "required": true,
+      "aspect_ratio": "21:9",
+      "size": {
+        "width": 2560,
+        "height": 1097
+      },
+      "background": "solid black (blended over the red as light)",
+      "used_for": "Lights hanging across the top, over the header",
+      "prompt": "Photorealistic festive string lights hanging in three gentle overlapping swags from the top edge, running continuously from the left edge to the right edge. Thin dark wire, small round warm-white and golden glass bulbs, evenly spaced, each with a clear bright core and a soft amber glow. All of the lights are in the upper 60% of the frame and the lower 40% is empty black. Isolated on a pure solid black #000000 background with nothing else in the frame.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, cropped subject, cut-off edges, background scenery, floor, cast shadow on background, gradient background, red bulbs, blue bulbs, multicolour bulbs, lens flare streaks, bokeh"
+    },
+    {
+      "order": 4,
+      "file_name": "04-hanging-ornaments.png",
+      "required": true,
+      "aspect_ratio": "16:9",
+      "size": {
+        "width": 2560,
+        "height": 1440
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Paper decorations hanging below the lights, cut apart and placed individually",
+      "prompt": "Seven separate paper-cut Christmas decorations, each hanging straight down on its own thin gold thread from the top edge at different lengths: a cream snowflake, a bright red folded-paper bauble, a gold star, a cream bell, a crimson bauble with cut-out pattern, a small gold snowflake and a cream paper star. Evenly spaced in one row with wide gaps, none touching or overlapping. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. Every decoration is complete with clear space around it, only the threads touch the top edge, isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, cropped subject, cut-off edges, background scenery, floor, cast shadow on background, gradient background, overlapping objects"
+    },
+    {
+      "order": 5,
+      "file_name": "05-sleigh-reindeer.png",
+      "required": true,
+      "aspect_ratio": "21:9",
+      "size": {
+        "width": 2560,
+        "height": 1097
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Small sleigh flying across the moon and between sections",
+      "prompt": "Paper-cut side view of a sleigh flying from left to right and slightly upward, pulled by four leaping reindeer in a line with thin gold reins. A small Santa sits in the sleigh with a heap of wrapped gifts. Sleigh and reindeer mostly in dark burgundy paper with thin gold and cream details, so the silhouette reads clearly at small size. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. The subject is complete, fully inside the frame with clear space on every side, isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, cropped subject, cut-off edges, background scenery, floor, cast shadow on background, gradient background, extra legs, merged reindeer"
+    },
+    {
+      "order": 6,
+      "file_name": "06-gifts.png",
+      "required": true,
+      "aspect_ratio": "4:3",
+      "size": {
+        "width": 2048,
+        "height": 1536
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Accent beside the thank-you message",
+      "prompt": "A neat group of five paper-cut Christmas gift boxes in different sizes, wrapped in crimson, bright red and cream paper with gold and cream ribbon bows, with a small sprig of burgundy holly and two red paper baubles in front. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. The subject is complete, fully inside the frame with clear space on every side, isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, cropped subject, cut-off edges, background scenery, floor, cast shadow on background, gradient background"
+    },
+    {
+      "order": 7,
+      "file_name": "07-corner-branch.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Corner decoration, mirrored left and right around the message",
+      "prompt": "A paper-cut corner arrangement that fills the top-left of the frame in an L shape, one arm reaching right and the other reaching down: layered pine branches in burgundy and crimson paper, cream paper leaves, small red berries, a few gold leaves and one cream paper poinsettia with a gold centre. The lower-right half of the frame is empty. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. The arrangement may touch only the top and left edges, isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, background scenery, floor, cast shadow on background, gradient background"
+    },
+    {
+      "order": 8,
+      "file_name": "08-footer-village.png",
+      "required": true,
+      "aspect_ratio": "21:9",
+      "size": {
+        "width": 2560,
+        "height": 1097
+      },
+      "background": "transparent PNG if your tool supports it, otherwise solid blue #0000FF (it gets removed later)",
+      "used_for": "Closing strip at the bottom of the newsletter",
+      "prompt": "Wide paper-cut winter village running continuously from the left edge to the right edge along the bottom: layered cream snow hills, a row of small crimson and burgundy houses with glowing gold windows, and paper pine trees between them. The lowest quarter is smooth cream snow. Above the rooftops there is only the flat background. Style: premium handcrafted layered paper-cut art, photographed as a real paper diorama. Thick matte textured cardstock, crisp scissor-cut edges, several stacked layers with small soft shadows between them, fine paper grain. Palette limited to deep crimson #8E0F1A, bright Christmas red #C8182B, dark burgundy #4A0710, warm cream #FFF4E3 and small touches of soft gold #E8B75A. Soft warm light from the upper left. Elegant and festive, not childish. The artwork touches the left, right and bottom edges, with the area above it isolated on a perfectly flat, evenly lit, solid pure blue #0000FF background. No shadow, glow or gradient on the background, and no blue anywhere in the subject.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, background scenery, cast shadow on background, gradient background, Santa, people, vehicles"
+    },
+    {
+      "order": 9,
+      "file_name": "09-red-paper-texture.png",
+      "required": false,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Subtle texture behind the message area",
+      "prompt": "Flat overhead scan of one plain sheet of deep crimson #8E0F1A cardstock with very fine, even paper grain. Completely uniform colour and lighting from edge to edge, seamless and tileable. No objects, folds, patterns or vignette.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, frame, blurry, low resolution, plastic 3D render, glossy CGI, flat vector clip art, neon colours, purple, teal, objects, snowflakes, folds, creases, vignette"
+    }
+  ]
+}
