@@ -1,0 +1,220 @@
+{
+  "project": "MetaWeb holiday newsletter for customers",
+  "final_width": "600px (artwork made at 2x or larger so it stays sharp)",
+  "audience": "MetaWeb customers",
+  "concept": "Red glassmorphism. Frosted ruby glass cards and glowing glass ornaments float over a deep crimson background, with MetaWeb orange as the accent light. Deliberately different from the Trikon paper-cut design.",
+  "how_to_use": [
+    "Generate 02-glass-bauble.png first. If your tool accepts a reference image, use the one you like as the style reference for the other objects so all the glass matches.",
+    "Each prompt is complete on its own. Paste the prompt, and the negative prompt if your tool has a field for it.",
+    "Use the listed aspect ratio. If the exact pixel size is not available, export the largest size offered.",
+    "Keep the black background on files 02 to 08. Do not remove it.",
+    "Do not add any text or logo. Both are added in the layout.",
+    "Send all files back in one zip with the same file names, plus the MetaWeb logo."
+  ],
+  "needed_from_you": [
+    "MetaWeb logo as a transparent PNG or SVG, white or light version for the dark red background",
+    "Your holiday closing and reopening dates"
+  ],
+  "design_theme": {
+    "style": "Red glassmorphism",
+    "colours": {
+      "page_background": "#1E0206",
+      "email_background": "#2A0408",
+      "crimson": "#B3122A",
+      "glass_card": "#4A0D18",
+      "glass_card_border": "#A8505C",
+      "accent_orange": "#F05A27",
+      "heading_text": "#FFFFFF",
+      "body_text": "#FBE3E3"
+    },
+    "fonts": {
+      "headings": "Arial, Helvetica, sans-serif, bold",
+      "body": "Arial, Helvetica, sans-serif, 17px"
+    },
+    "cards": "Rounded corners (20px), thin light border, soft highlight along the top edge",
+    "button": "Orange #F05A27, dark text #1E0206, fully rounded",
+    "email_note": "Email apps do not support live glass blur. The frosted effect is built into the images, and the text sits on matching solid card colours so it stays readable everywhere.",
+    "animation": "The bauble floats gently, a light sweep crosses the glass, and small lights twinkle. Made from these still images, so no video is needed."
+  },
+  "layout_top_to_bottom": [
+    "MetaWeb logo",
+    "Hero: glass bauble, stars and snowflakes, with the headline",
+    "Thank-you message on a glass card, with the gift",
+    "Three glass cards: search, website, AI voice agent",
+    "Button",
+    "Holiday hours card",
+    "Closing message with the glass trees",
+    "Footer: address and unsubscribe"
+  ],
+  "copy": {
+    "subject_line": "Thank you for a great year, from all of us at MetaWeb",
+    "preview_text": "Warm holiday wishes, and three ideas for 2027.",
+    "headline": "Happy Holidays",
+    "sub_headline": "Thank you for growing with us",
+    "greeting": "To our customers",
+    "message": [
+      "Thank you for trusting MetaWeb with your business this year. Every campaign, website and idea we worked on together started with that trust, and we don't take it for granted.",
+      "We hope the break gives you time to switch off and enjoy good company."
+    ],
+    "section_heading": "Three ideas for 2027",
+    "cards": [
+      {
+        "icon": "05-icon-search.png",
+        "title": "Be found in search and AI answers",
+        "text": "More people now ask AI tools as well as Google. SEO and Answer Engine Optimisation help your business show up in both."
+      },
+      {
+        "icon": "06-icon-website.png",
+        "title": "Refresh your website",
+        "text": "The new year is a good time to check that your site is fast, clear and easy to use on a phone."
+      },
+      {
+        "icon": "07-icon-voice.png",
+        "title": "Answer every enquiry",
+        "text": "An AI Voice Agent can take calls after hours, answer common questions and pass the rest to your team."
+      }
+    ],
+    "call_to_action": {
+      "text": "Want to talk about your plans for 2027? Just reply to this email.",
+      "button_label": "Plan your 2027",
+      "button_link": "https://metaweb.com.au/contact-us/"
+    },
+    "holiday_hours": "Our office closes on [CLOSING DATE] and reopens on [REOPENING DATE].",
+    "closing": "We wish you, your team and your families a safe and happy holiday season. See you in 2027.",
+    "sign_off": "Warm wishes, the MetaWeb team",
+    "footer": [
+      "You are receiving this email as a MetaWeb customer.",
+      "MetaWeb, Unit 12/5 Meridian Pl, Bella Vista NSW 2153, Australia",
+      "1300 262 987 | metaweb.com.au",
+      "Unsubscribe"
+    ]
+  },
+  "assets": [
+    {
+      "order": 1,
+      "file_name": "01-hero-background.png",
+      "required": true,
+      "aspect_ratio": "4:5",
+      "size": {
+        "width": 2048,
+        "height": 2560
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Hero background behind the logo, main glass object and headline",
+      "prompt": "Vertical abstract background. Smooth flowing waves of deep red light, from near-black burgundy #1E0206 at the edges to rich crimson #B3122A around the middle, with one soft warm orange glow low on the right. Several large, very soft out-of-focus spheres of red light float at different depths. Two or three huge faint curved sheets of frosted glass overlap behind, barely visible. The top 20% is dark, calm and empty for a logo. The bottom 35% is dark, calm and empty for a headline. The bottom edge fades evenly into flat #2A0408. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands, objects, baubles, trees, snowflakes, busy detail"
+    },
+    {
+      "order": 2,
+      "file_name": "02-glass-bauble.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Main hero object, floating in the centre",
+      "prompt": "A large round Christmas bauble made of thick frosted ruby glass, with a polished orange-gold metal cap and small loop on top. Inside the translucent sphere, a small glowing glass star shines with warm orange light. Two thin curved ribbons of clear red glass orbit the bauble. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 3,
+      "file_name": "03-glass-star.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 1536,
+        "height": 1536
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Small floating decoration around the hero and closing section",
+      "prompt": "A chunky five-pointed star with soft rounded points, made of thick frosted red glass, tilted slightly to the right, with a warm orange glow in its core. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 4,
+      "file_name": "04-glass-snowflake.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 1536,
+        "height": 1536
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Small floating decoration around the hero and closing section",
+      "prompt": "A thick six-armed snowflake with simple, rounded, symmetrical branches, made of pale pink-white frosted glass with ruby red edges, seen at a slight angle. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 5,
+      "file_name": "05-icon-search.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 1536,
+        "height": 1536
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Icon for the search card",
+      "prompt": "A 3D magnifying glass icon with a thick ruby glass ring and handle, and a clear frosted lens. Behind the lens stand three rounded frosted glass bars rising from left to right, the tallest glowing warm orange. Slight three-quarter angle. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 6,
+      "file_name": "06-icon-website.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 1536,
+        "height": 1536
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Icon for the website card",
+      "prompt": "A 3D browser window icon: a thick rounded rectangle of frosted red glass with three small round dots in the top left corner and blank, simple raised glass blocks inside. A glossy orange mouse pointer arrow floats in front of the lower right corner. Slight three-quarter angle. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 7,
+      "file_name": "07-icon-voice.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 1536,
+        "height": 1536
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Icon for the AI voice agent card",
+      "prompt": "A 3D speech bubble icon made of thick frosted red glass, with five upright rounded sound-wave bars inside it, glowing warm orange and white, tallest in the middle. Slight three-quarter angle. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 8,
+      "file_name": "08-glass-gift.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "solid pure black #000000, flat and even. Do not use a transparent or checkerboard background: glass loses its glow when cut out, and black blends cleanly into the dark red design",
+      "used_for": "Thank-you section and closing section",
+      "prompt": "A gift box made of translucent frosted ruby glass with softly rounded corners, wrapped with a glossy orange-gold glass ribbon and a full bow on top. A warm light glows from inside the box. Slight three-quarter angle from above. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking. One single subject, complete and centred, fully inside the frame with clear space on every side, isolated on a perfectly flat solid pure black #000000 background. No floor, no surface, no reflection below, no cast shadow.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands"
+    },
+    {
+      "order": 9,
+      "file_name": "09-closing-landscape.png",
+      "required": true,
+      "aspect_ratio": "2:1",
+      "size": {
+        "width": 2048,
+        "height": 1024
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Closing image above the footer",
+      "prompt": "Wide winter scene made only of glass. A row of simple cone-shaped Christmas trees in different sizes, made of frosted red and crimson glass, some glowing warm orange inside, stands on smooth low hills of dark red frosted glass. Tiny soft points of light float in the air. The top 35% is dark and empty and fades evenly into flat #2A0408. The bottom edge fades evenly into flat #1E0206. Style: premium red glassmorphism, photorealistic 3D render. Thick frosted translucent glass with softly blurred refraction, smooth rounded edges, thin bright rim highlights and gentle inner glow. Deep crimson and ruby red glass, with small accents of warm orange #F05A27 light. Soft studio lighting from the upper left. Clean, modern, elegant and expensive looking.",
+      "negative_prompt": "text, letters, numbers, logo, watermark, signature, border, blurry, low resolution, noisy grain, flat vector, clip art, cartoon, paper-cut, wood, fabric, purple, blue, teal, green, neon cyberpunk, people, hands, baubles, houses, sleigh"
+    }
+  ]
+}
