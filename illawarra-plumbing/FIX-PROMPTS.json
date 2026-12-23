@@ -1,0 +1,246 @@
+{
+  "task": "Make 20 separate photos for an Australian plumbing company website.",
+  "how_to_work": [
+    "Work through \"fixes\" in order. Each number is one separate image. Never make a collage or grid.",
+    "EDIT: use the attached photo with the same file name. Change only what is listed and keep everything else in the photo the same.",
+    "NEW: make a new photo from the prompt. Do not copy the attached photos.",
+    "If you can only make one or a few at a time, stop there. When I say \"next\", carry on with the next number. Do not ask questions."
+  ],
+  "style_for_every_image": "Realistic candid photo from a real job in suburban New South Wales, Australia. Natural colour and light, real skin and metal, ordinary wear and dirt, no retouching. Keep the subject near the middle with space above the head and below the feet. Keep all corners naturally lit.",
+  "check_before_finishing_each_image": [
+    "Every hand has four fingers and one thumb, with normal clean fingertips",
+    "Arms and legs are separate from objects and never merge or pass through them",
+    "Every pipe joins something at both ends",
+    "Spanners grip the nut they are turning",
+    "No writing, logos or number plates",
+    "No watches"
+  ],
+  "never_include": [
+    "readable text",
+    "logos",
+    "brand names",
+    "watermark",
+    "face looking at camera",
+    "posed smile",
+    "extra or fused fingers",
+    "hands merging into tools",
+    "pipes that lead nowhere or join impossibly",
+    "CGI or 3D render look",
+    "plastic skin",
+    "HDR glow",
+    "oversaturated colour",
+    "spotless showroom surfaces",
+    "glowing water",
+    "US-style fittings",
+    "watches or jewellery",
+    "dark vignette"
+  ],
+  "fixes": [
+    {
+      "number": 1,
+      "do": "EDIT",
+      "page": "Hot Water Installation",
+      "file_name": "hot-water-installation-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "Valve has two blue handles, glove has garbled text, sleeve is hi-vis yellow",
+      "attached_photo": "hot-water-installation-02-what-we-do.jpg",
+      "change_only_this": "Give the lower brass valve one single blue lever handle, held by the gloved hand, and remove the second handle. Make the glove plain dark grey with no writing. Change the yellow and navy sleeve to plain royal blue."
+    },
+    {
+      "number": 2,
+      "do": "EDIT",
+      "page": "Albion Park location",
+      "file_name": "albion-park-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "A watch on both wrists, black smudge in lower-left corner",
+      "attached_photo": "albion-park-01-first.jpg",
+      "change_only_this": "Remove both watches and show bare wrists. Lighten the black lower-left corner so the ground there looks natural."
+    },
+    {
+      "number": 3,
+      "do": "EDIT",
+      "page": "Dapto location",
+      "file_name": "dapto-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "The tool on the tap is melted and misshapen",
+      "attached_photo": "dapto-01-first.jpg",
+      "change_only_this": "Replace the misshapen metal tool with one ordinary chrome adjustable spanner gripping the hexagonal nut of the tap. One hand holds the spanner handle and the other hand steadies the pipe. Lighten the dark lower-left corner."
+    },
+    {
+      "number": 4,
+      "do": "EDIT",
+      "page": "Gas Appliance Installation",
+      "file_name": "gas-appliance-installation-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Burner caps on the towel although the cooktop already has them, muddy gumboots in a kitchen",
+      "attached_photo": "gas-appliance-installation-01-first.jpg",
+      "change_only_this": "Leave only one plain black cast-iron trivet on the towel and remove the burner caps from it. Change the black gumboots to clean brown leather work boots with short socks."
+    },
+    {
+      "number": 5,
+      "do": "EDIT",
+      "page": "Hot Water Repairs",
+      "file_name": "hot-water-repairs-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "A second stream of water falls from nowhere under the hand",
+      "attached_photo": "hot-water-repairs-01-first.jpg",
+      "change_only_this": "Remove the thin stream of water that falls below the hand and wrist. Keep only the small trickle from the valve outlet."
+    },
+    {
+      "number": 6,
+      "do": "EDIT",
+      "page": "Drain Cleaning",
+      "file_name": "drain-cleaning-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Upper glove has too many fingers",
+      "attached_photo": "drain-cleaning-01-first.jpg",
+      "change_only_this": "Correct the upper gloved hand so it has exactly four fingers and one thumb wrapped naturally around the red hose. Remove the extra fingertip below the hose. Keep the lower hand as it is."
+    },
+    {
+      "number": 7,
+      "do": "NEW",
+      "page": "Toilet Installation",
+      "file_name": "toilet-installation-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "The arm melts into the toilet bowl",
+      "prompt": "Close view of a new white close-coupled toilet beside a tiled bathroom wall. One hand tightens the nut of a braided stainless steel hose under the left side of the cistern. The hose curves down to a small chrome stop tap on the wall. Only this one hand and forearm are visible, entering from the left in front of the wall, well clear of the bowl. Plain white tiles, terracotta floor tiles, soft window light. 50mm lens, f/4."
+    },
+    {
+      "number": 8,
+      "do": "NEW",
+      "page": "Toilet Installation",
+      "file_name": "toilet-installation-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "His leg passes through the toilet bowl and the pose is impossible",
+      "prompt": "A plumber in a plain royal-blue short-sleeve polo with no logo and navy work shorts and brown work boots kneels on one knee beside a new white toilet pan that sits flat on a tiled bathroom floor, seen from the side with the face turned down. Both hands hold the rim to line it up against the wall. His legs are fully beside the pan and never overlap it. A yellow spirit level lies on the floor and the cistern waits in an open plain cardboard box. Daylight from a frosted window. 28mm lens, f/5.6."
+    },
+    {
+      "number": 9,
+      "do": "NEW",
+      "page": "Emergency Plumber",
+      "file_name": "emergency-plumber-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "His head is hidden so he looks headless",
+      "prompt": "At night in an older home laundry, a plumber in a plain royal-blue short-sleeve polo with no logo and navy work shorts kneels and tightens a stainless steel repair clamp on a leaking copper pipe with a small spanner. Seen from behind and slightly to the side, with the full back of the head and hair clearly visible above the shoulders. Both arms stay below shoulder height. A work light on the floor lights the pipe, with a black bucket and wet towel below. 35mm lens, f/2.8."
+    },
+    {
+      "number": 10,
+      "do": "NEW",
+      "page": "Water Leak Detection",
+      "file_name": "water-leak-detection-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "Glove fingers look like balloons, water looks like string, wall is too ruined and dark",
+      "prompt": "A neat square opening cut in a painted plasterboard wall shows one copper water pipe clipped to a timber stud. A pinhole leak in the pipe makes a fine spray and a wet trail running down the pipe. The wall has one faint water stain. A plain black torch beam lights the pipe from outside the frame. No hands are visible. A little plaster dust lies on a drop sheet below. Bright enough to see the wall clearly. 50mm lens, f/4."
+    },
+    {
+      "number": 11,
+      "do": "NEW",
+      "page": "Gas Pipe Service",
+      "file_name": "gas-pipe-service-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "Fingertips look bruised and wounded, and the tool shape is wrong",
+      "prompt": "Two clean, healthy bare hands tighten a brass gas fitting on a copper pipe with two ordinary chrome spanners. The pipe runs through drilled holes in an open timber wall frame. Nails and fingertips look normal and clean. A small red pipe cutter and a pencil rest on the timber. Soft daylight. 50mm lens, f/4."
+    },
+    {
+      "number": 12,
+      "do": "NEW",
+      "page": "Gas Leak Detection",
+      "file_name": "gas-leak-detection-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Power point is not Australian, cooker shape is impossible, light comes from nowhere",
+      "prompt": "One hand holds a small yellow and black gas detector with a thin flexible metal probe. The probe tip is held close to a brass gas fitting on a copper pipe that comes out of a plain painted kitchen wall. The fitting has a yellow lever valve and a braided hose going to the back of a freestanding white cooker pulled out from the wall. The detector screen is blank. No power points are in view. Natural window light. 35mm lens, f/4."
+    },
+    {
+      "number": 13,
+      "do": "NEW",
+      "page": "Stormwater and Roof Plumbing",
+      "file_name": "stormwater-roof-plumbing-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Meaningless bracket, downpipe does not meet the gutter, gumboots on a ladder",
+      "prompt": "A plumber in a plain royal-blue short-sleeve polo with no logo and navy work shorts, work gloves and brown leather work boots stands on a secured aluminium ladder at the eave of a single-storey brick home, seen from behind. He uses a cordless screwdriver to fix a plain metal strap around a round white downpipe on the brick wall. The top of the downpipe joins an outlet in the underside of the grey gutter with two elbows. Corrugated metal roof, overcast light after rain. 28mm lens, f/5.6."
+    },
+    {
+      "number": 14,
+      "do": "NEW",
+      "page": "Tap Maintenance",
+      "file_name": "tap-maintenance-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Spanner jaws are bent and do not grip the tap",
+      "prompt": "Two bare hands service an older chrome bathroom basin tap. One hand holds an ordinary adjustable spanner with both flat jaws closed tight on the brass hexagonal nut at the top of the tap. The other hand steadies the chrome tap body. The tap has a short spout pointing into the white basin. The cross handle, a new black rubber washer and a screwdriver lie on a folded cloth behind. Soft window light. 50mm lens, f/4."
+    },
+    {
+      "number": 15,
+      "do": "NEW",
+      "page": "Gas Leak Detection",
+      "file_name": "gas-leak-detection-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "Shows a water valve on a hot water tank, not gas",
+      "prompt": "Small soap bubbles form around one brass nut where a copper gas pipe joins the outlet of a grey outdoor gas meter on a brick wall. The pipe has a small lever valve with a yellow handle. The brass is dull and the brick wall is weathered. No hands are in the frame. Soft outdoor shade. 90mm macro lens, f/5.6, level with the joint."
+    },
+    {
+      "number": 16,
+      "do": "NEW",
+      "page": "Drain Camera Inspection",
+      "file_name": "drain-camera-inspection-02-what-we-do.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "550x670",
+      "mistake": "Glove fingertips look like balls",
+      "prompt": "Looking down into an open concrete inspection pit where a small waterproof drain camera head on a black push-rod cable is about to enter a 100mm pipe. The camera head is a short stainless steel cylinder with a ring of small white lights. A bare hand guides the cable, with four clearly separate, natural fingers and a thumb. There are leaves and dirt around the pit edge. Daylight from above, darker inside the pit. 35mm lens, f/5.6, from directly above at a slight angle."
+    },
+    {
+      "number": 17,
+      "do": "NEW",
+      "page": "Wollongong location",
+      "file_name": "wollongong-01-first.jpg",
+      "shape": "4:5 portrait",
+      "final_size": "620x690",
+      "mistake": "Two watches, and the water meters are not realistic",
+      "prompt": "A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts turns a single lever valve on a straight copper pipe in the service room of a small apartment building, seen from behind. Both wrists are bare. Two vertical copper pipes run from floor to ceiling, clipped to painted brickwork, each with one brass lever valve. There are no meters. The paint is scuffed and the concrete floor is swept. Fluorescent ceiling light with daylight from the doorway. 28mm lens, f/4, eye level."
+    },
+    {
+      "number": 18,
+      "do": "NEW",
+      "page": "Albion Park location",
+      "file_name": "albion-park-02-wide.jpg",
+      "shape": "16:9 landscape",
+      "final_size": "1450x700",
+      "mistake": "Wrong uniform, garbled number plate, car badge",
+      "prompt": "A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway, seen from the side so no number plate or badge shows, and a plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts carrying a white PVC pipe on one shoulder towards the side gate, seen from behind at a distance. The roof is concrete tile, the lawn is slightly patchy, and green farmland hills rise behind the houses. Soft early-morning sun. 28mm lens, f/8, eye level from the footpath."
+    },
+    {
+      "number": 19,
+      "do": "NEW",
+      "page": "Shellharbour location",
+      "file_name": "shellharbour-02-wide.jpg",
+      "shape": "16:9 landscape",
+      "final_size": "1450x700",
+      "mistake": "Wrong uniform, garbled number plate",
+      "prompt": "A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb, seen from the side so no number plate shows, and a plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts unrolling a red drain hose on the nature strip, seen from behind. Coastal banksia shrubs and dry grass are along the kerb, with a thin strip of ocean far in the distance. Clear morning light with sea haze. 28mm lens, f/8, eye level."
+    },
+    {
+      "number": 20,
+      "do": "NEW",
+      "page": "Wollongong location",
+      "file_name": "wollongong-02-wide.jpg",
+      "shape": "16:9 landscape",
+      "final_size": "1450x700",
+      "mistake": "Wrong uniform and a confusing street layout",
+      "prompt": "An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute parked neatly at the kerb, seen from the side, and a plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts kneeling on the grass verge at an open water meter box, seen from behind. The head is bare. There are overhead power lines and street trees. A steep forested escarpment rises behind the rooftops. Late-afternoon light, slightly warm. 35mm lens, f/8, eye level."
+    }
+  ]
+}
