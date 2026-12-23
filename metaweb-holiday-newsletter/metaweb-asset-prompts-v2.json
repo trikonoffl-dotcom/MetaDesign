@@ -34,7 +34,7 @@
   "animation": "Santa's sleigh glides gently, snow falls, fairy lights twinkle and light sweeps over the glass.",
   "copy": {
     "subject_line": "Thank you for a great year, from all of us at MetaWeb",
-    "preview_text": "Warm holiday wishes, and three ideas for 2027.",
+    "preview_text": "Warm holiday wishes, and four ideas for 2027.",
     "headline": "Happy Holidays",
     "sub_headline": "Thank you for growing with us",
     "greeting": "To our customers",
@@ -75,7 +75,7 @@
     "sign_off": "Warm wishes, the MetaWeb team",
     "footer": [
       "You are receiving this email as a MetaWeb customer.",
-      "MetaWeb, Unit 12/5 Meridian Pl, Bella Vista NSW 2153, Australia",
+      "MetaWeb<br>\nunit 12/5 Meridian Pl, Bella Vista<br>Australia",
       "1300 262 987 | metaweb.com.au",
       "Unsubscribe"
     ]
