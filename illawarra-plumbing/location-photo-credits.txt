@@ -1,0 +1,15 @@
+PHOTO CREDITS
+The banners have no text. The free licences need the photographer's name shown,
+so paste the line below under the big image, or at the bottom of that page.
+
+Wollongong page:
+<small>Centre photo: <a href="https://commons.wikimedia.org/wiki/File:Wollongong_Breakwater_Lighthouse_(8562842041).jpg">Wollongong Breakwater Lighthouse</a> by Alex Proimos, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped.</small>
+
+Shellharbour page:
+<small>Centre photo: <a href="https://commons.wikimedia.org/wiki/File:Shellharbour_Headland_-_panoramio.jpg">Shellharbour Headland</a> by Maurice van Creij, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, cropped and brightened.</small>
+
+Albion Park page:
+<small>Centre photo: <a href="https://commons.wikimedia.org/wiki/File:Rainbow_rays_over_Tongarra.jpg">Rainbow rays over Tongarra</a> by GoShow, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped. This banner is shared under the same licence.</small>
+
+Dapto page: no credit needed (CC0, photo by Mofeng1219)
+https://commons.wikimedia.org/wiki/File:Lake_Illawarra_April_2025.jpg
