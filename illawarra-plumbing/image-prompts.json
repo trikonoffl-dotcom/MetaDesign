@@ -48,7 +48,18 @@
       "lighting": "Soft daylight from a window on the left, slightly dim inside the cabinet.",
       "camera": "35mm lens, f/4, camera at waist height.",
       "alt_text": "Plumber repairing the waste pipe under a kitchen sink",
-      "check_before_use": "Trap runs sink outlet, U-bend, wall. One continuous pipe."
+      "check_before_use": "Trap runs sink outlet, U-bend, wall. One continuous pipe.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/kitchen-cooker-gas-hose.jpg",
+          "use_for": "cooker, hose and ordinary kitchen"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the cooker, hose and ordinary kitchen. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "about-intro",
@@ -70,7 +81,22 @@
       "lighting": "Early morning sun, low and soft, with long shadows on the concrete.",
       "camera": "35mm lens, f/4, eye level.",
       "alt_text": "Plumber unloading tools from a work ute outside a home",
-      "check_before_use": "Ute is right-hand drive. No invented lettering on doors."
+      "check_before_use": "Ute is right-hand drive. No invented lettering on doors.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/suburban-driveway.jpg",
+          "use_for": "local driveway, fence and trees"
+        },
+        {
+          "file": "references/pvc-pipe-and-fittings.jpg",
+          "use_for": "white PVC pipe and fittings"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the local driveway, fence and trees; image 3 shows the white PVC pipe and fittings. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "about-why-choose",
@@ -92,7 +118,14 @@
       "lighting": "Daylight from a frosted window mixed with a plain ceiling light.",
       "camera": "35mm lens, f/4, low angle at kneeling height.",
       "alt_text": "Plumber working neatly on a bathroom isolation valve",
-      "check_before_use": "Spanner jaws sit on the valve nut. Five fingers on each hand."
+      "check_before_use": "Spanner jaws sit on the valve nut. Five fingers on each hand.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "drain-cleaning-01-first",
@@ -114,7 +147,14 @@
       "lighting": "Bright overcast daylight with soft shadows.",
       "camera": "35mm lens, f/5.6, looking down at about 45 degrees.",
       "alt_text": "High-pressure hose clearing an outdoor drain",
-      "check_before_use": "One hose, entering the pipe opening. Pipe is about 100mm wide."
+      "check_before_use": "One hose, entering the pipe opening. Pipe is about 100mm wide.",
+      "reference_images": [
+        {
+          "file": "references/open-drain-red-hose.jpg",
+          "use_for": "drain opening and hose"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the drain opening and hose. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "drain-cleaning-02-what-we-do",
@@ -140,7 +180,9 @@
         "Blocked drain clearing",
         "Kitchen, bathroom and outdoor drains"
       ],
-      "check_before_use": "Snake is one continuous coil. Debris looks like hair, not roots."
+      "check_before_use": "Snake is one continuous coil. Debris looks like hair, not roots.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "blocked-sewer-pipe-01-first",
@@ -162,7 +204,18 @@
       "lighting": "Late-morning sun with open shade inside the trench.",
       "camera": "28mm lens, f/5.6, from standing height at the trench edge.",
       "alt_text": "Plumber exposing a sewer pipe damaged by tree roots",
-      "check_before_use": "Trench is shallow, about knee to thigh deep. Pipe runs along the trench."
+      "check_before_use": "Trench is shallow, about knee to thigh deep. Pipe runs along the trench.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/dig-with-shovel.jpg",
+          "use_for": "dug soil beside a house"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the dug soil beside a house. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "blocked-sewer-pipe-02-what-we-do",
@@ -188,7 +241,14 @@
         "Sewer pipe clearing",
         "Root removal and pipe repair"
       ],
-      "check_before_use": "Roots are fibrous and brown. New pipe is plain white PVC."
+      "check_before_use": "Roots are fibrous and brown. New pipe is plain white PVC.",
+      "reference_images": [
+        {
+          "file": "references/pvc-pipe-and-fittings.jpg",
+          "use_for": "white PVC pipe and fittings"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the white PVC pipe and fittings. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "gas-pipe-service-01-first",
@@ -210,7 +270,18 @@
       "lighting": "Soft morning shade on the side of the house.",
       "camera": "35mm lens, f/4, chest height.",
       "alt_text": "Gas fitter tightening a copper gas pipe connection at a meter",
-      "check_before_use": "Both spanners grip the same fitting. Meter has one inlet and one outlet."
+      "check_before_use": "Both spanners grip the same fitting. Meter has one inlet and one outlet.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/gas-hot-water-tank.jpg",
+          "use_for": "neat copper pipework on a brick wall"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the neat copper pipework on a brick wall. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "gas-pipe-service-02-what-we-do",
@@ -236,7 +307,9 @@
         "Gas pipe installation",
         "Work by licensed gas fitters"
       ],
-      "check_before_use": "Tool jaws close around the fitting, not the bare pipe."
+      "check_before_use": "Tool jaws close around the fitting, not the bare pipe.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "tap-maintenance-01-first",
@@ -258,7 +331,9 @@
       "lighting": "Window light from the left.",
       "camera": "50mm lens, f/4, just above the basin.",
       "alt_text": "Worn washer being replaced in a chrome bathroom tap",
-      "check_before_use": "Spout and tap body are one believable tap. Parts on the cloth match it."
+      "check_before_use": "Spout and tap body are one believable tap. Parts on the cloth match it.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "tap-maintenance-02-what-we-do",
@@ -284,7 +359,14 @@
         "Tap repairs and replacement",
         "Drips, washers and worn cartridges"
       ],
-      "check_before_use": "Only one drop, directly below the outlet."
+      "check_before_use": "Only one drop, directly below the outlet.",
+      "reference_images": [
+        {
+          "file": "references/kitchen-sink.jpg",
+          "use_for": "stainless sink and tap"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the stainless sink and tap. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "drain-camera-inspection-01-first",
@@ -306,7 +388,22 @@
       "lighting": "Bright overcast daylight.",
       "camera": "35mm lens, f/4, kneeling height.",
       "alt_text": "Plumber feeding a CCTV camera cable into a drain",
-      "check_before_use": "Cable runs unbroken from reel to drain."
+      "check_before_use": "Cable runs unbroken from reel to drain.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/open-drain-red-hose.jpg",
+          "use_for": "drain opening and hose"
+        },
+        {
+          "file": "references/drain-pit-camera-cable.jpg",
+          "use_for": "concrete pit and black camera cable"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the drain opening and hose; image 3 shows the concrete pit and black camera cable. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "drain-camera-inspection-02-what-we-do",
@@ -332,7 +429,14 @@
         "CCTV drain camera inspection",
         "See the cause before any digging"
       ],
-      "check_before_use": "Camera head is narrower than the pipe."
+      "check_before_use": "Camera head is narrower than the pipe.",
+      "reference_images": [
+        {
+          "file": "references/drain-pit-camera-cable.jpg",
+          "use_for": "concrete pit and black camera cable"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the concrete pit and black camera cable. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "water-leak-detection-01-first",
@@ -354,7 +458,14 @@
       "lighting": "Daylight from a doorway behind.",
       "camera": "35mm lens, f/4, waist height.",
       "alt_text": "Plumber listening for a hidden water leak under a floor",
-      "check_before_use": "Sensor touches the floor. Headphones connect to the device."
+      "check_before_use": "Sensor touches the floor. Headphones connect to the device.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "water-leak-detection-02-what-we-do",
@@ -380,7 +491,9 @@
         "Water leak detection",
         "Find the source, limit the damage"
       ],
-      "check_before_use": "Leak is small and comes from the pipe."
+      "check_before_use": "Leak is small and comes from the pipe.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "gas-leak-detection-01-first",
@@ -402,7 +515,14 @@
       "lighting": "Kitchen daylight with a torch filling the gap.",
       "camera": "35mm lens, f/4, low and close.",
       "alt_text": "Gas detector checking the connection behind a cooker",
-      "check_before_use": "No flame anywhere. Probe tip is near the fitting."
+      "check_before_use": "No flame anywhere. Probe tip is near the fitting.",
+      "reference_images": [
+        {
+          "file": "references/kitchen-cooker-gas-hose.jpg",
+          "use_for": "cooker, hose and ordinary kitchen"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the cooker, hose and ordinary kitchen. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "gas-leak-detection-02-what-we-do",
@@ -428,7 +548,14 @@
         "Gas leak detection",
         "Repairs by licensed gas fitters"
       ],
-      "check_before_use": "Bubbles are a small cluster at the joint only."
+      "check_before_use": "Bubbles are a small cluster at the joint only.",
+      "reference_images": [
+        {
+          "file": "references/gas-hot-water-tank.jpg",
+          "use_for": "neat copper pipework on a brick wall"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the neat copper pipework on a brick wall. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "emergency-plumber-01-first",
@@ -450,7 +577,14 @@
       "lighting": "Head torch and warm porch light, with a dark blue evening sky.",
       "camera": "35mm lens, f/2, kneeling height, slight natural grain.",
       "alt_text": "Emergency plumber shutting off water at night",
-      "check_before_use": "The hand is on the tap. Water level is shallow."
+      "check_before_use": "The hand is on the tap. Water level is shallow.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "emergency-plumber-02-what-we-do",
@@ -476,7 +610,14 @@
         "24/7 emergency plumbing",
         "Urgent repairs, day or night"
       ],
-      "check_before_use": "Clamp wraps fully around the pipe."
+      "check_before_use": "Clamp wraps fully around the pipe.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "hot-water-repairs-01-first",
@@ -498,7 +639,22 @@
       "lighting": "Soft side light in open shade.",
       "camera": "35mm lens, f/4, chest height.",
       "alt_text": "Plumber checking the relief valve on a hot water tank",
-      "check_before_use": "Drain line runs downward from the valve. Tank stands upright on a slab."
+      "check_before_use": "Drain line runs downward from the valve. Tank stands upright on a slab.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/electric-hot-water-tank.jpg",
+          "use_for": "tank shape, copper pipes and slab"
+        },
+        {
+          "file": "references/relief-valve.jpg",
+          "use_for": "brass relief valve shape"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the tank shape, copper pipes and slab; image 3 shows the brass relief valve shape. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "hot-water-repairs-02-what-we-do",
@@ -524,7 +680,14 @@
         "Hot water repairs",
         "Faults diagnosed and fixed"
       ],
-      "check_before_use": "Elements are bent metal loops on a round or hexagonal head."
+      "check_before_use": "Elements are bent metal loops on a round or hexagonal head.",
+      "reference_images": [
+        {
+          "file": "references/electric-hot-water-tank.jpg",
+          "use_for": "tank shape, copper pipes and slab"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the tank shape, copper pipes and slab. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "toilet-installation-01-first",
@@ -546,7 +709,18 @@
       "lighting": "Daylight from a frosted window.",
       "camera": "28mm lens, f/4, standing height.",
       "alt_text": "Plumber positioning a new toilet in a tiled bathroom",
-      "check_before_use": "Pan lines up with the waste outlet. No side flush lever."
+      "check_before_use": "Pan lines up with the waste outlet. No side flush lever.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/toilet.jpg",
+          "use_for": "toilet type and tiled bathroom"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the toilet type and tiled bathroom. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "toilet-installation-02-what-we-do",
@@ -572,7 +746,14 @@
         "Toilet installation",
         "New toilets and replacements"
       ],
-      "check_before_use": "Hose has two ends: stop valve and cistern."
+      "check_before_use": "Hose has two ends: stop valve and cistern.",
+      "reference_images": [
+        {
+          "file": "references/toilet.jpg",
+          "use_for": "toilet type and tiled bathroom"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the toilet type and tiled bathroom. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "hot-water-installation-01-first",
@@ -594,7 +775,22 @@
       "lighting": "Mid-morning sun with soft shade from the eaves.",
       "camera": "28mm lens, f/5.6, eye level.",
       "alt_text": "Plumbers delivering a new hot water system to a home",
-      "check_before_use": "Tank is roughly shoulder height. The trolley carries the weight."
+      "check_before_use": "Tank is roughly shoulder height. The trolley carries the weight.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/electric-hot-water-tank.jpg",
+          "use_for": "tank shape, copper pipes and slab"
+        },
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the tank shape, copper pipes and slab; image 3 shows the local brick home, roof, gutter and downpipe. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "hot-water-installation-02-what-we-do",
@@ -620,7 +816,14 @@
         "Hot water installation",
         "Electric, gas and heat pump systems"
       ],
-      "check_before_use": "Hot and cold pipes both reach the tank. Fan unit is a single piece."
+      "check_before_use": "Hot and cold pipes both reach the tank. Fan unit is a single piece.",
+      "reference_images": [
+        {
+          "file": "references/heat-pump-tank.jpg",
+          "use_for": "tank shape and copper pipe"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the tank shape and copper pipe. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "burst-pipe-repairs-01-first",
@@ -642,7 +845,14 @@
       "lighting": "Overcast daylight.",
       "camera": "35mm lens, f/5.6, looking down from kneeling height.",
       "alt_text": "Split water pipe found in a front lawn",
-      "check_before_use": "Split runs along the pipe. Water flows low, without a jet."
+      "check_before_use": "Split runs along the pipe. Water flows low, without a jet.",
+      "reference_images": [
+        {
+          "file": "references/garden-trench.jpg",
+          "use_for": "soil, brick edging and trench"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the soil, brick edging and trench. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "burst-pipe-repairs-02-what-we-do",
@@ -668,7 +878,14 @@
         "Burst pipe repair",
         "Damaged sections replaced"
       ],
-      "check_before_use": "Old, new and old pipe form one straight line."
+      "check_before_use": "Old, new and old pipe form one straight line.",
+      "reference_images": [
+        {
+          "file": "references/garden-trench.jpg",
+          "use_for": "soil, brick edging and trench"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the soil, brick edging and trench. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "stormwater-roof-plumbing-01-first",
@@ -690,7 +907,18 @@
       "lighting": "Bright cloud after rain, damp surfaces.",
       "camera": "35mm lens, f/5.6, from the ground looking slightly up.",
       "alt_text": "Plumber fixing a gutter bracket on a steel roof",
-      "check_before_use": "Ladder feet are on level ground. Gutter connects to the downpipe."
+      "check_before_use": "Ladder feet are on level ground. Gutter connects to the downpipe.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the local brick home, roof, gutter and downpipe. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "stormwater-roof-plumbing-02-what-we-do",
@@ -716,7 +944,18 @@
         "Stormwater and roof drainage",
         "Gutters, downpipes and drains"
       ],
-      "check_before_use": "Water flows from the downpipe into the pit."
+      "check_before_use": "Water flows from the downpipe into the pit.",
+      "reference_images": [
+        {
+          "file": "references/garden-tap-and-grate.jpg",
+          "use_for": "garden tap and round drain grate"
+        },
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the garden tap and round drain grate; image 2 shows the local brick home, roof, gutter and downpipe. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "gas-appliance-installation-01-first",
@@ -738,7 +977,14 @@
       "lighting": "Kitchen window light from the right.",
       "camera": "35mm lens, f/4, bench height.",
       "alt_text": "Gas fitter installing a new cooktop in a kitchen bench",
-      "check_before_use": "Cooktop matches the cut-out. Four burners, evenly spaced."
+      "check_before_use": "Cooktop matches the cut-out. Four burners, evenly spaced.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "gas-appliance-installation-02-what-we-do",
@@ -764,7 +1010,9 @@
         "Gas appliance installation",
         "Cooktops, heaters and more"
       ],
-      "check_before_use": "One hose from the wall fitting to the heater."
+      "check_before_use": "One hose from the wall fitting to the heater.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "albion-park-01-first",
@@ -786,7 +1034,22 @@
       "lighting": "Clear morning light.",
       "camera": "35mm lens, f/4, chest height.",
       "alt_text": "Plumber replacing an outdoor tap at a brick home",
-      "check_before_use": "Hills are gentle and green. No recognisable landmark."
+      "check_before_use": "Hills are gentle and green. No recognisable landmark.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/garden-tap-and-grate.jpg",
+          "use_for": "garden tap and round drain grate"
+        },
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the garden tap and round drain grate; image 3 shows the local brick home, roof, gutter and downpipe. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "albion-park-02-wide",
@@ -808,7 +1071,18 @@
       "lighting": "Soft early-morning sun.",
       "camera": "28mm lens, f/8, eye level from the footpath.",
       "alt_text": "Plumber arriving at a suburban brick home near green hills",
-      "check_before_use": "Ute parked legally. Houses line up with the street."
+      "check_before_use": "Ute parked legally. Houses line up with the street.",
+      "reference_images": [
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        },
+        {
+          "file": "references/suburban-driveway.jpg",
+          "use_for": "local driveway, fence and trees"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the local brick home, roof, gutter and downpipe; image 2 shows the local driveway, fence and trees. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "shellharbour-01-first",
@@ -830,7 +1104,14 @@
       "lighting": "Bright coastal daylight with thin cloud.",
       "camera": "35mm lens, f/5.6, chest height.",
       "alt_text": "Plumber repairing an outdoor shower at a coastal home",
-      "check_before_use": "Shower pipe is fixed to the wall and connects to the tap."
+      "check_before_use": "Shower pipe is fixed to the wall and connects to the tap.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "shellharbour-02-wide",
@@ -852,7 +1133,9 @@
       "lighting": "Clear morning light with sea haze.",
       "camera": "28mm lens, f/8, eye level.",
       "alt_text": "Plumber working on a coastal suburban street",
-      "check_before_use": "Ocean is only a distant strip. No recognisable landmark."
+      "check_before_use": "Ocean is only a distant strip. No recognisable landmark.",
+      "reference_images": [],
+      "reference_instruction": ""
     },
     {
       "id": "dapto-01-first",
@@ -874,7 +1157,14 @@
       "lighting": "Daylight from a louvre window.",
       "camera": "35mm lens, f/4, low angle.",
       "alt_text": "Plumber replacing a laundry tap in an older home",
-      "check_before_use": "Hot and cold taps are a matching pair."
+      "check_before_use": "Hot and cold taps are a matching pair.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "dapto-02-wide",
@@ -896,7 +1186,22 @@
       "lighting": "Mid-morning light with soft cloud.",
       "camera": "28mm lens, f/8, eye level.",
       "alt_text": "Plumber laying drain pipe in front of a brick home",
-      "check_before_use": "Trench is shallow and straight. The escarpment is forested, not alpine."
+      "check_before_use": "Trench is shallow and straight. The escarpment is forested, not alpine.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        },
+        {
+          "file": "references/brick-home-gutter.jpg",
+          "use_for": "local brick home, roof, gutter and downpipe"
+        },
+        {
+          "file": "references/pvc-pipe-and-fittings.jpg",
+          "use_for": "white PVC pipe and fittings"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only; image 2 shows the local brick home, roof, gutter and downpipe; image 3 shows the white PVC pipe and fittings. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "wollongong-01-first",
@@ -918,7 +1223,14 @@
       "lighting": "Fluorescent ceiling light with daylight from the doorway.",
       "camera": "28mm lens, f/4, eye level.",
       "alt_text": "Plumber checking water valves in an apartment building",
-      "check_before_use": "Each meter has its own straight pipe in and out."
+      "check_before_use": "Each meter has its own straight pipe in and out.",
+      "reference_images": [
+        {
+          "file": "references/uniform.jpg",
+          "use_for": "shirt and shorts colour only"
+        }
+      ],
+      "reference_instruction": "Attached: image 1 shows the shirt and shorts colour only. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images."
     },
     {
       "id": "wollongong-02-wide",
@@ -940,7 +1252,9 @@
       "lighting": "Late-afternoon light, slightly warm.",
       "camera": "35mm lens, f/8, eye level.",
       "alt_text": "Plumber at a water meter on a street below the escarpment",
-      "check_before_use": "The escarpment is forested. No recognisable landmark."
+      "check_before_use": "The escarpment is forested. No recognisable landmark.",
+      "reference_images": [],
+      "reference_instruction": ""
     }
   ]
 }
