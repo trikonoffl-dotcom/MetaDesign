@@ -1,0 +1,197 @@
+{
+  "project": "MetaWeb holiday newsletter, version 2",
+  "final_width": "600px (artwork made at 2x or larger so it stays sharp)",
+  "audience": "MetaWeb customers",
+  "concept": "Bigger, brighter and more festive. Santa flies out of the hero in a red glass sleigh, a garland with ornaments frames the logo, and every service has its own full-width picture instead of a small icon.",
+  "how_to_use": [
+    "Generate 11-santa-sleigh.png first. Use the Santa you like as the character reference for 17-santa-closing.png, so it is the same Santa.",
+    "Then use the same image as the style reference for the other files.",
+    "Each prompt is complete on its own. Use the negative prompt if your tool has a field for it.",
+    "Keep the green background on files 11, 12 and 17. I remove it.",
+    "Do not add text or logos.",
+    "Send all 8 files back with the same names."
+  ],
+  "needed_from_you": [
+    "Your holiday closing and reopening dates",
+    "A larger MetaWeb logo for dark backgrounds, if you have one"
+  ],
+  "reused_from_version_1": [
+    "02-glass-bauble.png",
+    "03-glass-star.png",
+    "04-glass-snowflake.png",
+    "08-glass-gift.png",
+    "09-closing-landscape.png"
+  ],
+  "layout_top_to_bottom": [
+    "Garland with ornaments and the MetaWeb logo",
+    "Hero: Santa in the glass sleigh in front of the moon, snow falling, large headline on a glass panel",
+    "Thank-you message with the glass gift",
+    "Four large service pictures, each with a heading and short text",
+    "Button and holiday hours",
+    "Closing: Santa giving a thumbs up in the glass tree landscape, with 'See you in 2027'",
+    "Footer"
+  ],
+  "animation": "Santa's sleigh glides gently, snow falls, fairy lights twinkle and light sweeps over the glass.",
+  "copy": {
+    "subject_line": "Thank you for a great year, from all of us at MetaWeb",
+    "preview_text": "Warm holiday wishes, and three ideas for 2027.",
+    "headline": "Happy Holidays",
+    "sub_headline": "Thank you for growing with us",
+    "greeting": "To our customers",
+    "message": [
+      "Thank you for trusting MetaWeb with your business this year. Every campaign, website and idea we worked on together started with that trust, and we don't take it for granted.",
+      "We hope the break gives you time to switch off and enjoy good company."
+    ],
+    "section_heading": "Ready to grow in 2027?",
+    "cards": [
+      {
+        "image": "13-service-search.png",
+        "title": "Be found first",
+        "text": "More people now ask AI tools as well as Google. SEO and Answer Engine Optimisation help your business show up in both."
+      },
+      {
+        "image": "14-service-website.png",
+        "title": "A website that works harder",
+        "text": "Start the year with a site that is fast, clear and easy to use on a phone. We design and build websites, online stores and apps."
+      },
+      {
+        "image": "15-service-social-ads.png",
+        "title": "Reach more customers",
+        "text": "Google, Facebook and Instagram ads put your business in front of people who are ready to buy."
+      },
+      {
+        "image": "16-service-voice.png",
+        "title": "Answer every enquiry",
+        "text": "An AI Voice Agent can take calls after hours, answer common questions and pass the rest to your team."
+      }
+    ],
+    "call_to_action": {
+      "text": "Want to talk about your plans for 2027? Just reply to this email.",
+      "button_label": "Plan your 2027",
+      "button_link": "https://metaweb.com.au/contact-us/"
+    },
+    "holiday_hours": "Our office closes on [CLOSING DATE] and reopens on [REOPENING DATE].",
+    "closing": "We wish you, your team and your families a safe and happy holiday season. See you in 2027.",
+    "sign_off": "Warm wishes, the MetaWeb team",
+    "footer": [
+      "You are receiving this email as a MetaWeb customer.",
+      "MetaWeb, Unit 12/5 Meridian Pl, Bella Vista NSW 2153, Australia",
+      "1300 262 987 | metaweb.com.au",
+      "Unsubscribe"
+    ]
+  },
+  "assets": [
+    {
+      "order": 1,
+      "file_name": "10-hero-scene.png",
+      "required": true,
+      "aspect_ratio": "4:5",
+      "size": {
+        "width": 2048,
+        "height": 2560
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Hero background behind Santa",
+      "prompt": "Vertical magical Christmas night scene. In the lower third, a cosy village of glossy red glass houses with glowing orange-gold windows, snow-covered roofs and lit Christmas trees, among soft white snow hills. Above it, a huge glowing warm golden-white moon in the centre of a deep crimson sky, with flowing ribbons of translucent red glass and sparkling gold dust sweeping across. Gentle snow falling. The top 18% is plain deep crimson sky for a logo. No Santa, no sleigh, no people, no animals. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 2,
+      "file_name": "11-santa-sleigh.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "solid pure green #00FF00, it gets removed later",
+      "used_for": "Main hero character, flying in front of the moon",
+      "prompt": "A friendly original 3D Santa Claus character: round cheerful face, rosy cheeks, warm brown eyes, small round gold glasses, big fluffy curled white beard, bright red velvet coat and hat with thick white fur trim, wide black belt with gold buckle, white gloves. He sits in a large ornate sleigh made of glossy translucent ruby glass with polished gold runners and trim, waving happily with one raised hand and laughing, looking at the viewer. The back of the sleigh overflows with shiny red, white and gold wrapped presents. The sleigh is seen from the front left at a dynamic three-quarter angle, tilted slightly upward as if flying. Whole sleigh and whole Santa visible. No reindeer. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Isolated on a perfectly flat, evenly lit, solid pure green #00FF00 background. Complete and fully inside the frame with clear space on every side. No floor, no cast shadow, no green light or green reflections on the subject.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs, photo of a real person, actor, scary, skinny"
+    },
+    {
+      "order": 3,
+      "file_name": "12-garland-top.png",
+      "required": true,
+      "aspect_ratio": "2:1",
+      "size": {
+        "width": 2048,
+        "height": 1024
+      },
+      "background": "solid pure green #00FF00, it gets removed later",
+      "used_for": "Hangs across the top of the email around the logo",
+      "prompt": "A wide, rich Christmas garland hanging from the top edge across the full width, curving down lower at the left and right ends and higher in the middle. Lush red and gold frosted pine branches, red berries, glowing warm fairy lights, and hanging red glass baubles, gold stars and clear glass snowflakes on thin gold strings, longest at both ends. The centre bottom area is empty. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Isolated on a perfectly flat, evenly lit, solid pure green #00FF00 background. Complete and fully inside the frame with clear space on every side. No floor, no cast shadow, no green light or green reflections on the subject.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 4,
+      "file_name": "13-service-search.png",
+      "required": true,
+      "aspect_ratio": "16:9",
+      "size": {
+        "width": 2048,
+        "height": 1152
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Picture for the SEO and AI search card",
+      "prompt": "A large glossy ruby-glass magnifying glass with a gold rim stands on fresh snow. Seen through its lens, a small glowing shop with a red and white awning sits on top of a winner's podium made of glass, bigger and brighter than the plain little shops beside it. A gold location pin glows above the shop. Small wrapped presents and pine branches around the base. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Full-bleed wide scene that fills the whole frame, main objects large and centred, all important parts inside the middle 85% of the frame. Background is a rich glowing red Christmas setting with soft out-of-focus golden lights, not plain black.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 5,
+      "file_name": "14-service-website.png",
+      "required": true,
+      "aspect_ratio": "16:9",
+      "size": {
+        "width": 2048,
+        "height": 1152
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Picture for the website and app development card",
+      "prompt": "A modern silver laptop, open and facing the viewer at a slight angle, with a smartphone standing beside it. Both screens show the same beautiful bright online store layout, made only of picture areas, coloured blocks and rounded buttons, with a photo of a red gift box, and no readable text. Glass interface panels and a shopping bag float out of the laptop screen in 3D. The desk is decorated with snow, gold baubles and pine branches. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Full-bleed wide scene that fills the whole frame, main objects large and centred, all important parts inside the middle 85% of the frame. Background is a rich glowing red Christmas setting with soft out-of-focus golden lights, not plain black.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 6,
+      "file_name": "15-service-social-ads.png",
+      "required": true,
+      "aspect_ratio": "16:9",
+      "size": {
+        "width": 2048,
+        "height": 1152
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Picture for the social media and paid ads card",
+      "prompt": "A big smartphone stands upright in the snow like a Christmas chimney, and a glossy red glass megaphone bursts out of its screen. From the megaphone fly glossy 3D hearts, thumbs up, plain speech bubbles, gold stars and gold coins. A rising gold arrow curves behind the phone. Wrapped presents and glowing fairy lights around the base. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Full-bleed wide scene that fills the whole frame, main objects large and centred, all important parts inside the middle 85% of the frame. Background is a rich glowing red Christmas setting with soft out-of-focus golden lights, not plain black.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 7,
+      "file_name": "16-service-voice.png",
+      "required": true,
+      "aspect_ratio": "16:9",
+      "size": {
+        "width": 2048,
+        "height": 1152
+      },
+      "background": "full image, no cut-out needed",
+      "used_for": "Picture for the AI voice agent card",
+      "prompt": "A cute, friendly small robot assistant with a rounded glossy white and ruby glass body, big warm glowing eyes and a red Santa hat, wearing a gold headset with microphone. It sits behind a small reception desk decorated with a garland, waving one hand and holding a red telephone handset in the other. Glowing orange sound waves flow out from the headset. A small gold service bell on the desk. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Full-bleed wide scene that fills the whole frame, main objects large and centred, all important parts inside the middle 85% of the frame. Background is a rich glowing red Christmas setting with soft out-of-focus golden lights, not plain black.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs"
+    },
+    {
+      "order": 8,
+      "file_name": "17-santa-closing.png",
+      "required": true,
+      "aspect_ratio": "1:1",
+      "size": {
+        "width": 2048,
+        "height": 2048
+      },
+      "background": "solid pure green #00FF00, it gets removed later",
+      "used_for": "Closing section, standing beside the farewell message",
+      "prompt": "The same character as in 11-santa-sleigh.png. A friendly original 3D Santa Claus character: round cheerful face, rosy cheeks, warm brown eyes, small round gold glasses, big fluffy curled white beard, bright red velvet coat and hat with thick white fur trim, wide black belt with gold buckle, white gloves, and tall black boots. He stands full body, facing the viewer, winking and giving a thumbs up with one hand, while the other hand holds a big red velvet sack full of shiny presents over his shoulder. Whole body visible from hat to boots. Style: premium, highly detailed 3D animated-film quality render mixed with red glassmorphism. Glossy translucent ruby glass with bright rim highlights, soft refraction and warm inner glow, next to rich real textures such as soft fur, velvet and polished gold. Palette of bright Christmas red, crimson and ruby, warm white, polished gold and glowing orange #F05A27. Bright, vivid, festive and joyful, with strong contrast, cinematic lighting, warm key light from the upper left and glowing orange rim light. Expensive advertising campaign look. Isolated on a perfectly flat, evenly lit, solid pure green #00FF00 background. Complete and fully inside the frame with clear space on every side. No floor, no cast shadow, no green light or green reflections on the subject.",
+      "negative_prompt": "text, letters, numbers, words, logo, brand names, watermark, signature, border, frame, blurry, low resolution, flat vector, clip art, paper-cut, dull, empty, plain, dark and gloomy, purple, blue, teal, neon cyberpunk, deformed hands, extra fingers, extra limbs, photo of a real person, actor, scary, skinny"
+    }
+  ]
+}
