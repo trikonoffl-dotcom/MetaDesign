@@ -1,7 +1,7 @@
 You are making 39 separate photos for an Australian plumbing company's website. I have attached one reference sheet with 16 labelled photos (A to P).
 
 HOW TO WORK
-- Make every image in the list below, in order, starting at 1. Each number is its own separate image. Never make a collage, grid or contact sheet.
+- Make every image in the list below, in order. Each number is its own separate image. Never make a collage, grid or contact sheet.
 - If you can only make one image or a few at a time, make as many as you can, then stop. When I say "next", carry on from the next number. Do not ask me questions and do not skip any.
 - Give each image the file name shown.
 
@@ -14,7 +14,7 @@ STYLE FOR EVERY IMAGE
 - Vary the people, houses and camera angles so the set does not look repeated.
 
 NEVER INCLUDE
-readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings.
+readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings, watches or jewellery, dark vignette.
 
 REFERENCE SHEET
 Use a photo only for the detail named here. Do not copy its layout, and ignore its labels, logos, text and people.
@@ -74,7 +74,7 @@ A plain chrome kitchen mixer tap with a single water drop hanging from the spout
 A plumber in UNIFORM kneels on a lawn, seen from behind, feeding a stiff black push-rod camera cable from a wire reel into an open PVC drain opening. A small rugged monitor in an open case stands on the grass, angled away so its screen shows only a soft grey circular pipe view. The gloves are worn and slightly muddy. Bright overcast daylight. 35mm lens, f/4, kneeling height. Use reference P and K and C. Do not show: interface graphics on the screen, surveillance camera, video camera on tripod.
 
 13. Drain Camera Inspection | drain-camera-inspection-02-what-we-do.jpg | TALL, final crop 550x670
-Looking down into an open concrete inspection pit where a small waterproof drain camera head on a black push-rod cable is about to enter a 100mm pipe. The camera head is a short stainless steel cylinder with a ring of small white lights. A gloved hand guides the cable. There are leaves and dirt around the pit edge. Daylight from above, darker inside the pit. 35mm lens, f/5.6, from directly above at a slight angle. Use reference C. Do not show: surveillance camera, interface graphics.
+Looking down into an open concrete inspection pit where a small waterproof drain camera head on a black push-rod cable is about to enter a 100mm pipe. The camera head is a short stainless steel cylinder with a ring of small white lights. A bare hand guides the cable, with four clearly separate, natural fingers and a thumb. There are leaves and dirt around the pit edge. Daylight from above, darker inside the pit. 35mm lens, f/5.6, from directly above at a slight angle. Use reference C. Do not show: surveillance camera, interface graphics.
 
 14. Water Leak Detection | water-leak-detection-01-first.jpg | SQUARE-ISH, final crop 620x690
 A plumber in UNIFORM and over-ear headphones holds an acoustic leak detector, a slim rod with a round ground sensor, against a tiled floor, seen from the side with the face turned down. It is an ordinary hallway beside a laundry. The skirting board has a faint swollen water stain. Daylight from a doorway behind. 35mm lens, f/4, waist height. Use reference P. Do not show: laser beams, thermal colour overlay, metal detector coil.
@@ -86,7 +86,7 @@ A neat square opening cut in a plasterboard wall shows a copper water pipe with 
 Hands hold a small handheld gas detector with a flexible metal probe next to the brass connection behind a pulled-out kitchen gas cooker. The copper supply pipe comes from the wall with a small lever valve. There is a little dust on the floor where the cooker stood. All burners are off. Kitchen daylight with a torch filling the gap. 35mm lens, f/4, low and close. Use reference I. Do not show: flame, lit burner, visible gas cloud, smoke, sparks, candle, cigarette lighter.
 
 17. Gas Leak Detection | gas-leak-detection-02-what-we-do.jpg | TALL, final crop 550x670
-Small soap bubbles form around the threaded joint of a brass gas fitting on a copper pipe after leak-test solution has been sprayed on it. A gloved hand holds a plain unlabelled spray bottle at the side of the frame. The brass is dull and the brick wall behind is weathered. Soft outdoor shade. 90mm macro lens, f/5.6, level with the joint. Use reference G. Do not show: flame, smoke, visible gas cloud, sparks, large floating bubbles.
+Small soap bubbles form around one brass nut where a copper gas pipe joins the outlet of a grey outdoor gas meter on a brick wall. The pipe has a small lever valve with a yellow handle. The brass is dull and the brick wall is weathered. No hands are in the frame. Soft outdoor shade. 90mm macro lens, f/5.6, level with the joint. Do not show: flame, smoke, visible gas cloud, sparks, large floating bubbles, water heater or tank, blue plastic valve cap, people.
 
 18. Emergency Plumber | emergency-plumber-01-first.jpg | SQUARE-ISH, final crop 620x690
 A plumber in UNIFORM and a head torch kneels on a wet concrete path at night, seen from behind, closing a brass stop tap at a front-garden water meter. Shallow water runs over the path and reflects a porch light. An open tool bag sits on dry ground. Head torch and warm porch light, with a dark blue evening sky. 35mm lens, f/2, kneeling height, slight natural grain. Use reference P. Do not show: police lights, fire, dramatic storm, lens flare.
@@ -131,27 +131,27 @@ A gas fitter in UNIFORM lowers a new black glass four-burner gas cooktop into th
 A newly installed gas space heater in an ordinary living room, with a hand tightening the wall gas connection beside it. The heater is a simple white upright unit against a painted wall. The bayonet-style wall fitting is brass and the timber floor has a rug at the edge. Soft winter daylight from a side window. 35mm lens, f/4, low angle. Do not show: open flames outside the heater, smoke, fireplace with logs.
 
 32. Albion Park location | albion-park-01-first.jpg | SQUARE-ISH, final crop 620x690
-A plumber in UNIFORM replaces a brass garden tap on the brick wall of a single-storey family home, seen from behind. A green lawn, a timber paling fence and low green hills are in the soft background. Clear morning light. 35mm lens, f/4, chest height. Use reference P and E and A.
+A plumber in UNIFORM tightens a brass garden tap on the brick wall of a single-storey family home with one adjustable spanner, seen from behind. Both wrists are bare. A green lawn, a timber paling fence and low green hills are in the soft background. Clear morning light. 35mm lens, f/4, chest height. Use reference P and E and A.
 
 33. Albion Park location | albion-park-02-wide.jpg | WIDE, final crop 1450x700
-A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway and a plumber carrying pipe towards the side gate, seen from behind at a distance. The roof is concrete tile, the lawn is slightly patchy, and green farmland hills rise behind the houses. Soft early-morning sun. 28mm lens, f/8, eye level from the footpath. Use reference A and N. Do not show: signwriting on the vehicle, American mailbox, two-storey mansion.
+A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway, seen from the side so no number plate or badge shows, and a plumber in UNIFORM carrying a white PVC pipe on one shoulder towards the side gate, seen from behind at a distance. The roof is concrete tile, the lawn is slightly patchy, and green farmland hills rise behind the houses. Soft early-morning sun. 28mm lens, f/8, eye level from the footpath. Use reference P and A and N. Do not show: signwriting on the vehicle, American mailbox, two-storey mansion.
 
 34. Shellharbour location | shellharbour-01-first.jpg | SQUARE-ISH, final crop 620x690
 A plumber in UNIFORM services an outdoor shower tap on the rendered side wall of a coastal home, seen from behind. There is light salt corrosion on the old chrome fitting, sandy paving underfoot and coastal shrubs along the fence. Bright coastal daylight with thin cloud. 35mm lens, f/5.6, chest height. Use reference P.
 
 35. Shellharbour location | shellharbour-02-wide.jpg | WIDE, final crop 1450x700
-A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb and a plumber unrolling a drain hose on the nature strip, seen from behind. Coastal banksia shrubs and dry grass are along the kerb, with a thin strip of ocean far in the distance. Clear morning light with sea haze. 28mm lens, f/8, eye level. Do not show: signwriting on the vehicle, palm-lined resort, lighthouse, surfers.
+A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb, seen from the side so no number plate shows, and a plumber in UNIFORM unrolling a red drain hose on the nature strip, seen from behind. Coastal banksia shrubs and dry grass are along the kerb, with a thin strip of ocean far in the distance. Clear morning light with sea haze. 28mm lens, f/8, eye level. Use reference P. Do not show: signwriting on the vehicle, palm-lined resort, lighthouse, surfers.
 
 36. Dapto location | dapto-01-first.jpg | SQUARE-ISH, final crop 620x690
-A plumber in UNIFORM kneels at the laundry trough of an older brick home, seen from the side with the face turned down, replacing a washing machine tap. The trough is stainless steel, the tiles are plain white and the painted cupboard is slightly chipped. Daylight from a louvre window. 35mm lens, f/4, low angle. Use reference P.
+A plumber in UNIFORM kneels at the laundry trough of an older brick home, seen from the side with the face turned down, tightening the nut on a chrome washing machine tap with one simple adjustable spanner. The other hand rests on the trough. The trough is stainless steel, the tiles are plain white and the painted cupboard is slightly chipped. Daylight from a louvre window. 35mm lens, f/4, low angle. Use reference P.
 
 37. Dapto location | dapto-02-wide.jpg | WIDE, final crop 1450x700
 The front yard of a 1970s red-brick home where a plumber in UNIFORM works in a shallow, neat trench, seen from behind, laying a white PVC drain pipe. Turf is stacked on a tarp and safety barriers stand beside the trench. A line of forested escarpment is in the hazy background. Mid-morning light with soft cloud. 28mm lens, f/8, eye level. Use reference P and A and L. Do not show: snow-capped mountains, deep unsupported trench.
 
 38. Wollongong location | wollongong-01-first.jpg | SQUARE-ISH, final crop 620x690
-A plumber in UNIFORM works on copper pipes in the service cupboard of a small apartment building, seen from behind, closing a lever valve. Four small water meters are mounted in a row on painted brickwork. The paint is scuffed and the concrete floor is swept. Fluorescent ceiling light with daylight from the doorway. 28mm lens, f/4, eye level. Use reference P. Do not show: tangled pipes, readable meter numbers.
+A plumber in UNIFORM turns a single lever valve on a straight copper pipe in the service room of a small apartment building, seen from behind. Both wrists are bare. Two vertical copper pipes run from floor to ceiling, clipped to painted brickwork, each with one brass lever valve. There are no meters. The paint is scuffed and the concrete floor is swept. Fluorescent ceiling light with daylight from the doorway. 28mm lens, f/4, eye level. Use reference P. Do not show: tangled pipes, readable meter numbers.
 
 39. Wollongong location | wollongong-02-wide.jpg | WIDE, final crop 1450x700
-An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute out front and a plumber opening a footpath water meter box, seen from behind. There are overhead power lines and street trees. A steep forested escarpment rises behind the rooftops. Late-afternoon light, slightly warm. 35mm lens, f/8, eye level. Do not show: signwriting on the vehicle, snow-capped mountains, skyscrapers, lighthouse.
+An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute parked neatly at the kerb, seen from the side, and a plumber in UNIFORM kneeling on the grass verge at an open water meter box, seen from behind. The head is bare. There are overhead power lines and street trees. A steep forested escarpment rises behind the rooftops. Late-afternoon light, slightly warm. 35mm lens, f/8, eye level. Use reference P. Do not show: signwriting on the vehicle, snow-capped mountains, skyscrapers, lighthouse.
 
-Start now with image 1.
+Start now with the first image.

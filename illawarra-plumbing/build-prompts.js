@@ -5,12 +5,12 @@ const SLOT={
  what:{w:550,h:670,ar:'4:5'}, wide:{w:1450,h:700,ar:'16:9'}};
 const UNI='a plain royal-blue short-sleeve work polo with no logo and navy work shorts';
 const FRAME={
- about:'Vertical frame. Main subject in the middle of the frame, away from the left and right edges. The lower-left corner is plain, darker background.',
+ about:'Vertical frame. Main subject in the middle of the frame, away from the left and right edges. The lower-left corner is plain and uncluttered, with no black shading.',
  why:'Vertical frame. Main subject in the middle of the frame with a little space on every side.',
- first:'Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background.',
+ first:'Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain and uncluttered, with no black shading.',
  what:'Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background.',
  wide:'Wide horizontal frame. Main subject right of centre, calm background on the left, nothing important near the top or bottom edge.'};
-const AVOID=['readable text','logos','brand names','watermark','face looking at camera','posed smile','extra or fused fingers','hands merging into tools','pipes that lead nowhere or join impossibly','CGI or 3D render look','plastic skin','HDR glow','oversaturated colour','spotless showroom surfaces','glowing water','US-style fittings'];
+const AVOID=['readable text','logos','brand names','watermark','face looking at camera','posed smile','extra or fused fingers','hands merging into tools','pipes that lead nowhere or join impossibly','CGI or 3D render look','plastic skin','HDR glow','oversaturated colour','spotless showroom surfaces','glowing water','US-style fittings','watches or jewellery','dark vignette'];
 const A=[];
 const add=(id,page,slot,o)=>{const s=SLOT[slot];A.push({id,page,section:{about:'About us',why:'Why choose our plumbing team',first:'First section',what:'What we do',wide:'First full-width section'}[slot],
  file_name:id+'.jpg',size:{width:s.w,height:s.h,export_2x:`${s.w*2}x${s.h*2}`},generate:{aspect_ratio:s.ar,then:`crop to ${s.w}:${s.h}`},
@@ -77,7 +77,7 @@ S('drain-camera-inspection','Drain Camera Inspection',{
  light:'Bright overcast daylight.',cam:'35mm lens, f/4, kneeling height.',no:['interface graphics on the screen','surveillance camera','video camera on tripod'],
  alt:'Plumber feeding a CCTV camera cable into a drain',check:'Cable runs unbroken from reel to drain.'},{
  scene:'Looking down into an open concrete inspection pit where a small waterproof drain camera head on a black push-rod cable is about to enter a 100mm pipe.',
- detail:'The camera head is a short stainless steel cylinder with a ring of small white lights. A gloved hand guides the cable. There are leaves and dirt around the pit edge.',
+ detail:'The camera head is a short stainless steel cylinder with a ring of small white lights. A bare hand guides the cable, with four clearly separate, natural fingers and a thumb. There are leaves and dirt around the pit edge.',
  light:'Daylight from above, darker inside the pit.',cam:'35mm lens, f/5.6, from directly above at a slight angle.',no:['surveillance camera','interface graphics'],
  alt:'Drain camera head entering a pipe in an inspection pit',badge:['CCTV drain camera inspection','See the cause before any digging'],check:'Camera head is narrower than the pipe.'});
 S('water-leak-detection','Water Leak Detection',{
@@ -94,9 +94,9 @@ S('gas-leak-detection','Gas Leak Detection',{
  detail:'The copper supply pipe comes from the wall with a small lever valve. There is a little dust on the floor where the cooker stood. All burners are off.',
  light:'Kitchen daylight with a torch filling the gap.',cam:'35mm lens, f/4, low and close.',no:['flame','lit burner','visible gas cloud','smoke','sparks','candle','cigarette lighter'],
  alt:'Gas detector checking the connection behind a cooker',check:'No flame anywhere. Probe tip is near the fitting.'},{
- scene:'Small soap bubbles form around the threaded joint of a brass gas fitting on a copper pipe after leak-test solution has been sprayed on it.',
- detail:'A gloved hand holds a plain unlabelled spray bottle at the side of the frame. The brass is dull and the brick wall behind is weathered.',
- light:'Soft outdoor shade.',cam:'90mm macro lens, f/5.6, level with the joint.',no:['flame','smoke','visible gas cloud','sparks','large floating bubbles'],
+ scene:'Small soap bubbles form around one brass nut where a copper gas pipe joins the outlet of a grey outdoor gas meter on a brick wall.',
+ detail:'The pipe has a small lever valve with a yellow handle. The brass is dull and the brick wall is weathered. No hands are in the frame.',
+ light:'Soft outdoor shade.',cam:'90mm macro lens, f/5.6, level with the joint.',no:['flame','smoke','visible gas cloud','sparks','large floating bubbles','water heater or tank','blue plastic valve cap','people'],
  alt:'Bubbles showing a gas leak at a brass pipe joint',badge:['Gas leak detection','Repairs by licensed gas fitters'],check:'Bubbles are a small cluster at the joint only.'});
 S('emergency-plumber','Emergency Plumber',{
  scene:`A plumber in ${UNI} and a head torch kneels on a wet concrete path at night, seen from behind, closing a brass stop tap at a front-garden water meter.`,
@@ -164,37 +164,37 @@ S('gas-appliance-installation','Gas Appliance Installation',{
 
 const L=(slug,town,first,wide)=>{add(slug+'-01-first',town+' location','first',first);add(slug+'-02-wide',town+' location','wide',wide)};
 L('albion-park','Albion Park',{
- scene:`A plumber in ${UNI} replaces a brass garden tap on the brick wall of a single-storey family home, seen from behind.`,
+ scene:`A plumber in ${UNI} tightens a brass garden tap on the brick wall of a single-storey family home with one adjustable spanner, seen from behind. Both wrists are bare.`,
  detail:'A green lawn, a timber paling fence and low green hills are in the soft background.',
  light:'Clear morning light.',cam:'35mm lens, f/4, chest height.',alt:'Plumber replacing an outdoor tap at a brick home',check:'Hills are gentle and green. No recognisable landmark.'},{
- scene:'A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway and a plumber carrying pipe towards the side gate, seen from behind at a distance.',
+ scene:'A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway, seen from the side so no number plate or badge shows, and a plumber in '+UNI+' carrying a white PVC pipe on one shoulder towards the side gate, seen from behind at a distance.',
  detail:'The roof is concrete tile, the lawn is slightly patchy, and green farmland hills rise behind the houses.',
  light:'Soft early-morning sun.',cam:'28mm lens, f/8, eye level from the footpath.',no:['signwriting on the vehicle','American mailbox','two-storey mansion'],alt:'Plumber arriving at a suburban brick home near green hills',check:'Ute parked legally. Houses line up with the street.'});
 L('shellharbour','Shellharbour',{
  scene:`A plumber in ${UNI} services an outdoor shower tap on the rendered side wall of a coastal home, seen from behind.`,
  detail:'There is light salt corrosion on the old chrome fitting, sandy paving underfoot and coastal shrubs along the fence.',
  light:'Bright coastal daylight with thin cloud.',cam:'35mm lens, f/5.6, chest height.',alt:'Plumber repairing an outdoor shower at a coastal home',check:'Shower pipe is fixed to the wall and connects to the tap.'},{
- scene:'A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb and a plumber unrolling a drain hose on the nature strip, seen from behind.',
+ scene:'A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb, seen from the side so no number plate shows, and a plumber in '+UNI+' unrolling a red drain hose on the nature strip, seen from behind.',
  detail:'Coastal banksia shrubs and dry grass are along the kerb, with a thin strip of ocean far in the distance.',
  light:'Clear morning light with sea haze.',cam:'28mm lens, f/8, eye level.',no:['signwriting on the vehicle','palm-lined resort','lighthouse','surfers'],alt:'Plumber working on a coastal suburban street',check:'Ocean is only a distant strip. No recognisable landmark.'});
 L('dapto','Dapto',{
- scene:`A plumber in ${UNI} kneels at the laundry trough of an older brick home, seen from the side with the face turned down, replacing a washing machine tap.`,
+ scene:`A plumber in ${UNI} kneels at the laundry trough of an older brick home, seen from the side with the face turned down, tightening the nut on a chrome washing machine tap with one simple adjustable spanner. The other hand rests on the trough.`,
  detail:'The trough is stainless steel, the tiles are plain white and the painted cupboard is slightly chipped.',
  light:'Daylight from a louvre window.',cam:'35mm lens, f/4, low angle.',alt:'Plumber replacing a laundry tap in an older home',check:'Hot and cold taps are a matching pair.'},{
  scene:`The front yard of a 1970s red-brick home where a plumber in ${UNI} works in a shallow, neat trench, seen from behind, laying a white PVC drain pipe.`,
  detail:'Turf is stacked on a tarp and safety barriers stand beside the trench. A line of forested escarpment is in the hazy background.',
  light:'Mid-morning light with soft cloud.',cam:'28mm lens, f/8, eye level.',no:['snow-capped mountains','deep unsupported trench'],alt:'Plumber laying drain pipe in front of a brick home',check:'Trench is shallow and straight. The escarpment is forested, not alpine.'});
 L('wollongong','Wollongong',{
- scene:`A plumber in ${UNI} works on copper pipes in the service cupboard of a small apartment building, seen from behind, closing a lever valve.`,
- detail:'Four small water meters are mounted in a row on painted brickwork. The paint is scuffed and the concrete floor is swept.',
- light:'Fluorescent ceiling light with daylight from the doorway.',cam:'28mm lens, f/4, eye level.',no:['tangled pipes','readable meter numbers'],alt:'Plumber checking water valves in an apartment building',check:'Each meter has its own straight pipe in and out.'},{
- scene:'An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute out front and a plumber opening a footpath water meter box, seen from behind.',
+ scene:`A plumber in ${UNI} turns a single lever valve on a straight copper pipe in the service room of a small apartment building, seen from behind. Both wrists are bare.`,
+ detail:'Two vertical copper pipes run from floor to ceiling, clipped to painted brickwork, each with one brass lever valve. There are no meters. The paint is scuffed and the concrete floor is swept.',
+ light:'Fluorescent ceiling light with daylight from the doorway.',cam:'28mm lens, f/4, eye level.',no:['tangled pipes','readable meter numbers'],alt:'Plumber checking water valves in an apartment building',check:'Pipes run straight from floor to ceiling. One hand is on the lever.'},{
+ scene:'An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute parked neatly at the kerb, seen from the side, and a plumber in '+UNI+' kneeling on the grass verge at an open water meter box, seen from behind. The head is bare.',
  detail:'There are overhead power lines and street trees. A steep forested escarpment rises behind the rooftops.',
  light:'Late-afternoon light, slightly warm.',cam:'35mm lens, f/8, eye level.',no:['signwriting on the vehicle','snow-capped mountains','skyscrapers','lighthouse'],alt:'Plumber at a water meter on a street below the escarpment',check:'The escarpment is forested. No recognisable landmark.'});
 
 // Client photos to attach with each prompt. role = what the AI should take from it.
 const ROLE={uniform:'shirt and shorts colour only','open-drain-red-hose':'drain opening and hose','drain-pit-camera-cable':'concrete pit and black camera cable','electric-hot-water-tank':'tank shape, copper pipes and slab','gas-hot-water-tank':'neat copper pipework on a brick wall','heat-pump-tank':'tank shape and copper pipe','relief-valve':'brass relief valve shape','brick-home-gutter':'local brick home, roof, gutter and downpipe','garden-trench':'soil, brick edging and trench','pvc-pipe-and-fittings':'white PVC pipe and fittings','dig-with-shovel':'dug soil beside a house','suburban-driveway':'local driveway, fence and trees','toilet':'toilet type and tiled bathroom','kitchen-cooker-gas-hose':'cooker, hose and ordinary kitchen','kitchen-sink':'stainless sink and tap','garden-tap-and-grate':'garden tap and round drain grate'};
-const REF={'home-about':['kitchen-cooker-gas-hose'],'about-intro':['suburban-driveway','pvc-pipe-and-fittings'],'drain-cleaning-01-first':['open-drain-red-hose'],'blocked-sewer-pipe-01-first':['dig-with-shovel'],'blocked-sewer-pipe-02-what-we-do':['pvc-pipe-and-fittings'],'gas-pipe-service-01-first':['gas-hot-water-tank'],'tap-maintenance-02-what-we-do':['kitchen-sink'],'drain-camera-inspection-01-first':['open-drain-red-hose','drain-pit-camera-cable'],'drain-camera-inspection-02-what-we-do':['drain-pit-camera-cable'],'gas-leak-detection-01-first':['kitchen-cooker-gas-hose'],'gas-leak-detection-02-what-we-do':['gas-hot-water-tank'],'hot-water-repairs-01-first':['electric-hot-water-tank','relief-valve'],'hot-water-repairs-02-what-we-do':['electric-hot-water-tank'],'toilet-installation-01-first':['toilet'],'toilet-installation-02-what-we-do':['toilet'],'hot-water-installation-01-first':['electric-hot-water-tank','brick-home-gutter'],'hot-water-installation-02-what-we-do':['heat-pump-tank'],'burst-pipe-repairs-01-first':['garden-trench'],'burst-pipe-repairs-02-what-we-do':['garden-trench'],'stormwater-roof-plumbing-01-first':['brick-home-gutter'],'stormwater-roof-plumbing-02-what-we-do':['garden-tap-and-grate','brick-home-gutter'],'albion-park-01-first':['garden-tap-and-grate','brick-home-gutter'],'albion-park-02-wide':['brick-home-gutter','suburban-driveway'],'dapto-02-wide':['brick-home-gutter','pvc-pipe-and-fittings']};
+const REF={'home-about':['kitchen-cooker-gas-hose'],'about-intro':['suburban-driveway','pvc-pipe-and-fittings'],'drain-cleaning-01-first':['open-drain-red-hose'],'blocked-sewer-pipe-01-first':['dig-with-shovel'],'blocked-sewer-pipe-02-what-we-do':['pvc-pipe-and-fittings'],'gas-pipe-service-01-first':['gas-hot-water-tank'],'tap-maintenance-02-what-we-do':['kitchen-sink'],'drain-camera-inspection-01-first':['open-drain-red-hose','drain-pit-camera-cable'],'drain-camera-inspection-02-what-we-do':['drain-pit-camera-cable'],'gas-leak-detection-01-first':['kitchen-cooker-gas-hose'],'hot-water-repairs-01-first':['electric-hot-water-tank','relief-valve'],'hot-water-repairs-02-what-we-do':['electric-hot-water-tank'],'toilet-installation-01-first':['toilet'],'toilet-installation-02-what-we-do':['toilet'],'hot-water-installation-01-first':['electric-hot-water-tank','brick-home-gutter'],'hot-water-installation-02-what-we-do':['heat-pump-tank'],'burst-pipe-repairs-01-first':['garden-trench'],'burst-pipe-repairs-02-what-we-do':['garden-trench'],'stormwater-roof-plumbing-01-first':['brick-home-gutter'],'stormwater-roof-plumbing-02-what-we-do':['garden-tap-and-grate','brick-home-gutter'],'albion-park-01-first':['garden-tap-and-grate','brick-home-gutter'],'albion-park-02-wide':['brick-home-gutter','suburban-driveway'],'dapto-02-wide':['brick-home-gutter','pvc-pipe-and-fittings']};
 for(const a of A){const r=[...(/royal-blue/.test(a.prompt)?['uniform']:[]),...(REF[a.id]||[])];
  a.reference_images=r.map(k=>({file:`references/${k}.jpg`,use_for:ROLE[k]}));
  a.reference_instruction=r.length?`Attached: ${r.map((k,i)=>`image ${i+1} shows the ${ROLE[k]}`).join('; ')}. Use these only for those details. Make a new photo with the scene and framing described here. Ignore any logos, labels, text or people in the attached images.`:'';}
