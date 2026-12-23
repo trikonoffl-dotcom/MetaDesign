@@ -1,0 +1,946 @@
+{
+  "project": "Illawarra Plumbing & Drainer - website images",
+  "how_to_use": "Each entry in \"assets\" is one image. Paste its \"prompt\" into your generator. If the tool has a negative prompt box, paste \"negative_prompt\" there; otherwise add it after the prompt as \"Avoid: ...\". Generate 4 versions, check them against \"check_before_use\", crop to \"size\" and export at 2x if the source is large enough.",
+  "rules": [
+    "Do not add the business name or logo in the generator. It will misspell it.",
+    "Do not generate the owner, the team, awards or certificates. Use the real photos.",
+    "Do not use generated images in Recent Projects or Gallery. Those must show real jobs.",
+    "Reject any image with wrong hands, impossible pipe joins or invented lettering."
+  ],
+  "brand": {
+    "navy": "#0A1E3C",
+    "navy_deep": "#06142B",
+    "blue": "#0C71C3",
+    "blue_light": "#2EA3F2"
+  },
+  "keep_real": [
+    {
+      "slot": "About Us - award section, large",
+      "size": "660x690",
+      "file": "crops/award-finalist-2022-660x690@2x.jpg",
+      "why": "Real 2022 finalist certificate"
+    },
+    {
+      "slot": "About Us - award section, small",
+      "size": "270x360",
+      "file": "crops/award-best-tradie-270x360@2x.jpg",
+      "why": "Real Best Tradie award photo"
+    }
+  ],
+  "assets": [
+    {
+      "id": "home-about",
+      "page": "Home",
+      "section": "About us",
+      "file_name": "home-about.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts crouches at an open kitchen sink cabinet, seen from behind and to the side, tightening the slip nut on a white plastic P-trap by hand. An open canvas tool bag, an old towel and a small bucket sit on the timber floor beside the cabinet. The kitchen is lived-in, with a kettle and a tea towel on the bench. Vertical frame. Main subject in the middle of the frame, away from the left and right edges. The lower-left corner is plain, darker background. Soft daylight from a window on the left, slightly dim inside the cabinet. 35mm lens, f/4, camera at waist height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft daylight from a window on the left, slightly dim inside the cabinet.",
+      "camera": "35mm lens, f/4, camera at waist height.",
+      "alt_text": "Plumber repairing the waste pipe under a kitchen sink",
+      "check_before_use": "Trap runs sink outlet, U-bend, wall. One continuous pipe."
+    },
+    {
+      "id": "about-intro",
+      "page": "About Us",
+      "section": "About us",
+      "file_name": "about-intro.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts lifts a red tool case from the open side tray of a plain white work ute parked in a suburban driveway, seen from behind at three-quarter angle. Lengths of white PVC pipe are strapped to the roof rack and a coiled red hose hangs inside the tray. A brick-veneer house and a clipped lawn are behind, slightly out of focus. Vertical frame. Main subject in the middle of the frame, away from the left and right edges. The lower-left corner is plain, darker background. Early morning sun, low and soft, with long shadows on the concrete. 35mm lens, f/4, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "signwriting on the vehicle, readable number plate, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Early morning sun, low and soft, with long shadows on the concrete.",
+      "camera": "35mm lens, f/4, eye level.",
+      "alt_text": "Plumber unloading tools from a work ute outside a home",
+      "check_before_use": "Ute is right-hand drive. No invented lettering on doors."
+    },
+    {
+      "id": "about-why-choose",
+      "page": "About Us",
+      "section": "Why choose our plumbing team",
+      "file_name": "about-why-choose.jpg",
+      "size": {
+        "width": 690,
+        "height": 890,
+        "export_2x": "1380x1780"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 690:890"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts kneels on a drop sheet in a home bathroom, seen side-on with the face turned to the work, fitting a chrome isolation valve to a copper pipe with an adjustable spanner. The tools are laid out in a tidy row on the drop sheet. The vanity door is open and the older cream wall tiles have slightly uneven grout. Boot covers are on the work boots. Vertical frame. Main subject in the middle of the frame with a little space on every side. Daylight from a frosted window mixed with a plain ceiling light. 35mm lens, f/4, low angle at kneeling height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Daylight from a frosted window mixed with a plain ceiling light.",
+      "camera": "35mm lens, f/4, low angle at kneeling height.",
+      "alt_text": "Plumber working neatly on a bathroom isolation valve",
+      "check_before_use": "Spanner jaws sit on the valve nut. Five fingers on each hand."
+    },
+    {
+      "id": "drain-cleaning-01-first",
+      "page": "Drain Cleaning",
+      "section": "First section",
+      "file_name": "drain-cleaning-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Gloved hands feed a red high-pressure jetting hose into an open round PVC drain inspection opening set in a lawn. The white PVC rim is scuffed and stained, the screw cap lies on the grass, and there is wet soil around the opening. Black rubber gumboots are visible at the edge of the frame. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Bright overcast daylight with soft shadows. 35mm lens, f/5.6, looking down at about 45 degrees. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Bright overcast daylight with soft shadows.",
+      "camera": "35mm lens, f/5.6, looking down at about 45 degrees.",
+      "alt_text": "High-pressure hose clearing an outdoor drain",
+      "check_before_use": "One hose, entering the pipe opening. Pipe is about 100mm wide."
+    },
+    {
+      "id": "drain-cleaning-02-what-we-do",
+      "page": "Drain Cleaning",
+      "section": "What we do",
+      "file_name": "drain-cleaning-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A gloved hand pulls a thin steel drain snake, with a clump of wet hair and grey sludge on its tip, from an open shower floor waste. The square chrome grate has been lifted out and rests on small grey floor tiles. The tiles are wet, with faint soap residue in the grout. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Plain bathroom ceiling light with a little window light. 50mm lens, f/4, close and slightly above. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "sewage, gore, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Plain bathroom ceiling light with a little window light.",
+      "camera": "50mm lens, f/4, close and slightly above.",
+      "alt_text": "Hair blockage being removed from a shower drain",
+      "badge_text": [
+        "Blocked drain clearing",
+        "Kitchen, bathroom and outdoor drains"
+      ],
+      "check_before_use": "Snake is one continuous coil. Debris looks like hair, not roots."
+    },
+    {
+      "id": "blocked-sewer-pipe-01-first",
+      "page": "Blocked Sewer Pipe",
+      "section": "First section",
+      "file_name": "blocked-sewer-pipe-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts and black gumboots stands in a hand-dug trench beside a house, seen from behind, clearing soil from an old brown earthenware sewer pipe with a short shovel. Fine tree roots push through a cracked pipe joint. Clay soil is piled on a tarp and a level leans on the trench wall. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Late-morning sun with open shade inside the trench. 28mm lens, f/5.6, from standing height at the trench edge. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "raw sewage, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Late-morning sun with open shade inside the trench.",
+      "camera": "28mm lens, f/5.6, from standing height at the trench edge.",
+      "alt_text": "Plumber exposing a sewer pipe damaged by tree roots",
+      "check_before_use": "Trench is shallow, about knee to thigh deep. Pipe runs along the trench."
+    },
+    {
+      "id": "blocked-sewer-pipe-02-what-we-do",
+      "page": "Blocked Sewer Pipe",
+      "section": "What we do",
+      "file_name": "blocked-sewer-pipe-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Close view of tree roots packed inside the cut end of an old earthenware sewer pipe lying on a tarp beside a trench. Next to it is a new length of plain white PVC pipe and a rubber coupling with steel clamps, ready to be fitted. The soil is damp, and gloved hands hold the new pipe steady. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Flat overcast daylight. 50mm lens, f/5.6, crouching height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Flat overcast daylight.",
+      "camera": "50mm lens, f/5.6, crouching height.",
+      "alt_text": "Tree roots blocking an old sewer pipe beside its replacement",
+      "badge_text": [
+        "Sewer pipe clearing",
+        "Root removal and pipe repair"
+      ],
+      "check_before_use": "Roots are fibrous and brown. New pipe is plain white PVC."
+    },
+    {
+      "id": "gas-pipe-service-01-first",
+      "page": "Gas Pipe Service",
+      "section": "First section",
+      "file_name": "gas-pipe-service-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A gas fitter in a plain royal-blue short-sleeve work polo with no logo and navy work shorts uses two spanners to tighten a brass fitting on a copper gas pipe beside an outdoor gas meter, seen from over the shoulder. The copper pipe is clipped neatly to a red brick wall with saddle clips. The grey meter is weathered, with a small lever valve on the inlet side. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Soft morning shade on the side of the house. 35mm lens, f/4, chest height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "flame, sparks, smoke, corrugated yellow hose, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft morning shade on the side of the house.",
+      "camera": "35mm lens, f/4, chest height.",
+      "alt_text": "Gas fitter tightening a copper gas pipe connection at a meter",
+      "check_before_use": "Both spanners grip the same fitting. Meter has one inlet and one outlet."
+    },
+    {
+      "id": "gas-pipe-service-02-what-we-do",
+      "page": "Gas Pipe Service",
+      "section": "What we do",
+      "file_name": "gas-pipe-service-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Close view of two bare, clean hands pressing a copper fitting onto a copper pipe with a battery press tool in an open wall frame. The timber studs are plain pine and the pipe passes through neat drilled holes. A pipe cutter and pencil marks are visible on the timber. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Work light from the right with daylight behind. 50mm lens, f/4, level with the pipe. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "flame, sparks, electrical wires on the pipe, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Work light from the right with daylight behind.",
+      "camera": "50mm lens, f/4, level with the pipe.",
+      "alt_text": "Copper gas pipe being joined in a wall frame",
+      "badge_text": [
+        "Gas pipe installation",
+        "Work by licensed gas fitters"
+      ],
+      "check_before_use": "Tool jaws close around the fitting, not the bare pipe."
+    },
+    {
+      "id": "tap-maintenance-01-first",
+      "page": "Tap Maintenance",
+      "section": "First section",
+      "file_name": "tap-maintenance-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Two hands use an adjustable spanner to loosen the bonnet of an older chrome bathroom tap that has been partly taken apart. A new rubber washer, the tap handle and a small screwdriver sit on a folded cloth on the vanity. The white basin has light water marks. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Window light from the left. 50mm lens, f/4, just above the basin. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Window light from the left.",
+      "camera": "50mm lens, f/4, just above the basin.",
+      "alt_text": "Worn washer being replaced in a chrome bathroom tap",
+      "check_before_use": "Spout and tap body are one believable tap. Parts on the cloth match it."
+    },
+    {
+      "id": "tap-maintenance-02-what-we-do",
+      "page": "Tap Maintenance",
+      "section": "What we do",
+      "file_name": "tap-maintenance-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plain chrome kitchen mixer tap with a single water drop hanging from the spout over a stainless steel sink. The sink has fine scratches and a few water spots. A dish brush and an ordinary tiled splashback are behind, out of focus. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Soft late-afternoon window light. 70mm lens, f/4, level with the spout. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "splash crown, frozen water stream, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft late-afternoon window light.",
+      "camera": "70mm lens, f/4, level with the spout.",
+      "alt_text": "Dripping kitchen mixer tap over a stainless steel sink",
+      "badge_text": [
+        "Tap repairs and replacement",
+        "Drips, washers and worn cartridges"
+      ],
+      "check_before_use": "Only one drop, directly below the outlet."
+    },
+    {
+      "id": "drain-camera-inspection-01-first",
+      "page": "Drain Camera Inspection",
+      "section": "First section",
+      "file_name": "drain-camera-inspection-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts kneels on a lawn, seen from behind, feeding a stiff black push-rod camera cable from a wire reel into an open PVC drain opening. A small rugged monitor in an open case stands on the grass, angled away so its screen shows only a soft grey circular pipe view. The gloves are worn and slightly muddy. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Bright overcast daylight. 35mm lens, f/4, kneeling height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "interface graphics on the screen, surveillance camera, video camera on tripod, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Bright overcast daylight.",
+      "camera": "35mm lens, f/4, kneeling height.",
+      "alt_text": "Plumber feeding a CCTV camera cable into a drain",
+      "check_before_use": "Cable runs unbroken from reel to drain."
+    },
+    {
+      "id": "drain-camera-inspection-02-what-we-do",
+      "page": "Drain Camera Inspection",
+      "section": "What we do",
+      "file_name": "drain-camera-inspection-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Looking down into an open concrete inspection pit where a small waterproof drain camera head on a black push-rod cable is about to enter a 100mm pipe. The camera head is a short stainless steel cylinder with a ring of small white lights. A gloved hand guides the cable. There are leaves and dirt around the pit edge. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Daylight from above, darker inside the pit. 35mm lens, f/5.6, from directly above at a slight angle. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "surveillance camera, interface graphics, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Daylight from above, darker inside the pit.",
+      "camera": "35mm lens, f/5.6, from directly above at a slight angle.",
+      "alt_text": "Drain camera head entering a pipe in an inspection pit",
+      "badge_text": [
+        "CCTV drain camera inspection",
+        "See the cause before any digging"
+      ],
+      "check_before_use": "Camera head is narrower than the pipe."
+    },
+    {
+      "id": "water-leak-detection-01-first",
+      "page": "Water Leak Detection",
+      "section": "First section",
+      "file_name": "water-leak-detection-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts and over-ear headphones holds an acoustic leak detector, a slim rod with a round ground sensor, against a tiled floor, seen from the side with the face turned down. It is an ordinary hallway beside a laundry. The skirting board has a faint swollen water stain. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Daylight from a doorway behind. 35mm lens, f/4, waist height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "laser beams, thermal colour overlay, metal detector coil, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Daylight from a doorway behind.",
+      "camera": "35mm lens, f/4, waist height.",
+      "alt_text": "Plumber listening for a hidden water leak under a floor",
+      "check_before_use": "Sensor touches the floor. Headphones connect to the device."
+    },
+    {
+      "id": "water-leak-detection-02-what-we-do",
+      "page": "Water Leak Detection",
+      "section": "What we do",
+      "file_name": "water-leak-detection-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A neat square opening cut in a plasterboard wall shows a copper water pipe with a pinhole leak and a thin run of water down the pipe. The surrounding paint is stained and slightly bubbled. A gloved hand holds a torch pointed at the leak, and plaster dust lies on a drop sheet. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Torch light on the pipe with dim room light around it. 50mm lens, f/4, level with the opening. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "high-pressure spray, flooding, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Torch light on the pipe with dim room light around it.",
+      "camera": "50mm lens, f/4, level with the opening.",
+      "alt_text": "Leaking copper pipe found behind a stained wall",
+      "badge_text": [
+        "Water leak detection",
+        "Find the source, limit the damage"
+      ],
+      "check_before_use": "Leak is small and comes from the pipe."
+    },
+    {
+      "id": "gas-leak-detection-01-first",
+      "page": "Gas Leak Detection",
+      "section": "First section",
+      "file_name": "gas-leak-detection-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Hands hold a small handheld gas detector with a flexible metal probe next to the brass connection behind a pulled-out kitchen gas cooker. The copper supply pipe comes from the wall with a small lever valve. There is a little dust on the floor where the cooker stood. All burners are off. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Kitchen daylight with a torch filling the gap. 35mm lens, f/4, low and close. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "flame, lit burner, visible gas cloud, smoke, sparks, candle, cigarette lighter, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Kitchen daylight with a torch filling the gap.",
+      "camera": "35mm lens, f/4, low and close.",
+      "alt_text": "Gas detector checking the connection behind a cooker",
+      "check_before_use": "No flame anywhere. Probe tip is near the fitting."
+    },
+    {
+      "id": "gas-leak-detection-02-what-we-do",
+      "page": "Gas Leak Detection",
+      "section": "What we do",
+      "file_name": "gas-leak-detection-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Small soap bubbles form around the threaded joint of a brass gas fitting on a copper pipe after leak-test solution has been sprayed on it. A gloved hand holds a plain unlabelled spray bottle at the side of the frame. The brass is dull and the brick wall behind is weathered. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Soft outdoor shade. 90mm macro lens, f/5.6, level with the joint. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "flame, smoke, visible gas cloud, sparks, large floating bubbles, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft outdoor shade.",
+      "camera": "90mm macro lens, f/5.6, level with the joint.",
+      "alt_text": "Bubbles showing a gas leak at a brass pipe joint",
+      "badge_text": [
+        "Gas leak detection",
+        "Repairs by licensed gas fitters"
+      ],
+      "check_before_use": "Bubbles are a small cluster at the joint only."
+    },
+    {
+      "id": "emergency-plumber-01-first",
+      "page": "Emergency Plumber",
+      "section": "First section",
+      "file_name": "emergency-plumber-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts and a head torch kneels on a wet concrete path at night, seen from behind, closing a brass stop tap at a front-garden water meter. Shallow water runs over the path and reflects a porch light. An open tool bag sits on dry ground. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Head torch and warm porch light, with a dark blue evening sky. 35mm lens, f/2, kneeling height, slight natural grain. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "police lights, fire, dramatic storm, lens flare, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Head torch and warm porch light, with a dark blue evening sky.",
+      "camera": "35mm lens, f/2, kneeling height, slight natural grain.",
+      "alt_text": "Emergency plumber shutting off water at night",
+      "check_before_use": "The hand is on the tap. Water level is shallow."
+    },
+    {
+      "id": "emergency-plumber-02-what-we-do",
+      "page": "Emergency Plumber",
+      "section": "What we do",
+      "file_name": "emergency-plumber-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts fits a repair clamp to a copper pipe inside a laundry cupboard, seen from the side with the face hidden by the raised arm. Towels and a bucket are on the damp vinyl floor. A battery work light stands on an upturned crate. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Battery work light from below left, dark window behind. 35mm lens, f/2.8, crouching height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "high-pressure spray over the plumber, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Battery work light from below left, dark window behind.",
+      "camera": "35mm lens, f/2.8, crouching height.",
+      "alt_text": "After-hours repair to a leaking laundry pipe",
+      "badge_text": [
+        "24/7 emergency plumbing",
+        "Urgent repairs, day or night"
+      ],
+      "check_before_use": "Clamp wraps fully around the pipe."
+    },
+    {
+      "id": "hot-water-repairs-01-first",
+      "page": "Hot Water Repairs",
+      "section": "First section",
+      "file_name": "hot-water-repairs-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts kneels beside an outdoor electric storage hot water tank, seen from behind, testing the relief valve near the top of the cylinder with one hand. The off-white tank stands on a concrete slab against a brick wall. Insulated copper pipes connect at the side and a copper drain line runs down to the ground. The casing has light rust at the base. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Soft side light in open shade. 35mm lens, f/4, chest height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "energy label with text, flames, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft side light in open shade.",
+      "camera": "35mm lens, f/4, chest height.",
+      "alt_text": "Plumber checking the relief valve on a hot water tank",
+      "check_before_use": "Drain line runs downward from the valve. Tank stands upright on a slab."
+    },
+    {
+      "id": "hot-water-repairs-02-what-we-do",
+      "page": "Hot Water Repairs",
+      "section": "What we do",
+      "file_name": "hot-water-repairs-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Close view of hands replacing the lower heating element of an electric hot water tank, with the small access cover removed. The old element is coated in chalky white scale and lies on a cloth beside a new clean one. Insulation shows around the access opening. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Overcast daylight. 50mm lens, f/4, level with the opening. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "sparks, live exposed wiring being touched, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Overcast daylight.",
+      "camera": "50mm lens, f/4, level with the opening.",
+      "alt_text": "Scaled heating element being replaced in a hot water tank",
+      "badge_text": [
+        "Hot water repairs",
+        "Faults diagnosed and fixed"
+      ],
+      "check_before_use": "Elements are bent metal loops on a round or hexagonal head."
+    },
+    {
+      "id": "toilet-installation-01-first",
+      "page": "Toilet Installation",
+      "section": "First section",
+      "file_name": "toilet-installation-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts lowers a new white close-coupled toilet pan into position in a small tiled bathroom, seen from behind. The tiled wall has a capped waste outlet and a chrome water stop valve. The cistern waits in open plain cardboard and a spirit level lies on the floor. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Daylight from a frosted window. 28mm lens, f/4, standing height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "person using toilet, US-style tank lever, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Daylight from a frosted window.",
+      "camera": "28mm lens, f/4, standing height.",
+      "alt_text": "Plumber positioning a new toilet in a tiled bathroom",
+      "check_before_use": "Pan lines up with the waste outlet. No side flush lever."
+    },
+    {
+      "id": "toilet-installation-02-what-we-do",
+      "page": "Toilet Installation",
+      "section": "What we do",
+      "file_name": "toilet-installation-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Hands connect a braided stainless steel water hose to the inlet of a white dual-flush toilet cistern. The other end is fitted to a small chrome stop valve on the wall. The tiles are clean but ordinary and a fresh bead of white silicone is visible at the base. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Soft bathroom daylight. 50mm lens, f/4, low angle beside the toilet. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft bathroom daylight.",
+      "camera": "50mm lens, f/4, low angle beside the toilet.",
+      "alt_text": "Water hose being connected to a new toilet cistern",
+      "badge_text": [
+        "Toilet installation",
+        "New toilets and replacements"
+      ],
+      "check_before_use": "Hose has two ends: stop valve and cistern."
+    },
+    {
+      "id": "hot-water-installation-01-first",
+      "page": "Hot Water Installation",
+      "section": "First section",
+      "file_name": "hot-water-installation-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Two plumbers in plain royal-blue work polos with no logos move a new hot water cylinder on a hand trolley along the side of a brick house, seen from behind. The new cylinder is off-white with a strap around it. A prepared concrete slab and capped copper pipes are ready on the wall ahead. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Mid-morning sun with soft shade from the eaves. 28mm lens, f/5.6, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "energy label with text, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Mid-morning sun with soft shade from the eaves.",
+      "camera": "28mm lens, f/5.6, eye level.",
+      "alt_text": "Plumbers delivering a new hot water system to a home",
+      "check_before_use": "Tank is roughly shoulder height. The trolley carries the weight."
+    },
+    {
+      "id": "hot-water-installation-02-what-we-do",
+      "page": "Hot Water Installation",
+      "section": "What we do",
+      "file_name": "hot-water-installation-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A newly installed heat pump hot water system stands on a concrete slab beside a pale weatherboard house, with a gloved hand opening the cold water valve. The tall off-white tank has a fan unit with a round grille on top. Neat insulated copper pipes and a brass tempering valve are fixed to the wall. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Clear afternoon light in open shade. 35mm lens, f/5.6, chest height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "air conditioner on a wall bracket, energy label with text, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Clear afternoon light in open shade.",
+      "camera": "35mm lens, f/5.6, chest height.",
+      "alt_text": "New heat pump hot water system connected beside a house",
+      "badge_text": [
+        "Hot water installation",
+        "Electric, gas and heat pump systems"
+      ],
+      "check_before_use": "Hot and cold pipes both reach the tank. Fan unit is a single piece."
+    },
+    {
+      "id": "burst-pipe-repairs-01-first",
+      "page": "Burst Pipe Repairs",
+      "section": "First section",
+      "file_name": "burst-pipe-repairs-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Gloved hands hold a split copper water pipe in a muddy hole in a front lawn while water wells up from the lengthwise crack. Brown water has pooled in the hole. A small shovel and cut turf lie beside it. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Overcast daylight. 35mm lens, f/5.6, looking down from kneeling height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "geyser, explosion of water, frozen droplets, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Overcast daylight.",
+      "camera": "35mm lens, f/5.6, looking down from kneeling height.",
+      "alt_text": "Split water pipe found in a front lawn",
+      "check_before_use": "Split runs along the pipe. Water flows low, without a jet."
+    },
+    {
+      "id": "burst-pipe-repairs-02-what-we-do",
+      "page": "Burst Pipe Repairs",
+      "section": "What we do",
+      "file_name": "burst-pipe-repairs-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A finished repair on a buried water pipe: a new bright copper section joined to older dull brown copper with two couplings, in a clean, drained trench. A pipe cutter and the damaged offcut with its split lie on a cloth at the trench edge. A hand rests near the pipe, checking the joint is dry. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Soft daylight with no harsh shadow. 50mm lens, f/5.6, crouching height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft daylight with no harsh shadow.",
+      "camera": "50mm lens, f/5.6, crouching height.",
+      "alt_text": "New copper section joined into a repaired burst pipe",
+      "badge_text": [
+        "Burst pipe repair",
+        "Damaged sections replaced"
+      ],
+      "check_before_use": "Old, new and old pipe form one straight line."
+    },
+    {
+      "id": "stormwater-roof-plumbing-01-first",
+      "page": "Stormwater and Roof Plumbing",
+      "section": "First section",
+      "file_name": "stormwater-roof-plumbing-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts and work gloves stands on a secured ladder at the eaves of a single-storey house, seen from behind, fixing a bracket on a new steel gutter. The corrugated steel roof is mid-grey and the gutter drops into a round downpipe on a brick wall. A few leaves remain on the roof edge. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Bright cloud after rain, damp surfaces. 35mm lens, f/5.6, from the ground looking slightly up. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "standing on the roof edge, plumber leaning far off the ladder, snow, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Bright cloud after rain, damp surfaces.",
+      "camera": "35mm lens, f/5.6, from the ground looking slightly up.",
+      "alt_text": "Plumber fixing a gutter bracket on a steel roof",
+      "check_before_use": "Ladder feet are on level ground. Gutter connects to the downpipe."
+    },
+    {
+      "id": "stormwater-roof-plumbing-02-what-we-do",
+      "page": "Stormwater and Roof Plumbing",
+      "section": "What we do",
+      "file_name": "stormwater-roof-plumbing-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. Rainwater runs from a round steel downpipe into a grated stormwater pit set in a concrete path beside a brick house. Leaves are gathered at one side of the metal grate and the path is wet. A gloved hand clears the leaves away. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Grey daylight in light rain. 50mm lens, f/4, low angle. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "flood, frozen droplets, splash crown, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Grey daylight in light rain.",
+      "camera": "50mm lens, f/4, low angle.",
+      "alt_text": "Leaves being cleared from a stormwater pit grate",
+      "badge_text": [
+        "Stormwater and roof drainage",
+        "Gutters, downpipes and drains"
+      ],
+      "check_before_use": "Water flows from the downpipe into the pit."
+    },
+    {
+      "id": "gas-appliance-installation-01-first",
+      "page": "Gas Appliance Installation",
+      "section": "First section",
+      "file_name": "gas-appliance-installation-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A gas fitter in a plain royal-blue short-sleeve work polo with no logo and navy work shorts lowers a new black glass four-burner gas cooktop into the cut-out of a stone benchtop, seen from the side with the face turned down. The cupboard door below is open and shows a copper gas pipe with a lever valve. The cast-iron pot supports are stacked on a towel. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Kitchen window light from the right. 35mm lens, f/4, bench height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "lit burners, flame, pots on the cooktop, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Kitchen window light from the right.",
+      "camera": "35mm lens, f/4, bench height.",
+      "alt_text": "Gas fitter installing a new cooktop in a kitchen bench",
+      "check_before_use": "Cooktop matches the cut-out. Four burners, evenly spaced."
+    },
+    {
+      "id": "gas-appliance-installation-02-what-we-do",
+      "page": "Gas Appliance Installation",
+      "section": "What we do",
+      "file_name": "gas-appliance-installation-02-what-we-do.jpg",
+      "size": {
+        "width": 550,
+        "height": 670,
+        "export_2x": "1100x1340"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 550:670"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A newly installed gas space heater in an ordinary living room, with a hand tightening the wall gas connection beside it. The heater is a simple white upright unit against a painted wall. The bayonet-style wall fitting is brass and the timber floor has a rug at the edge. Vertical frame, tighter than a full scene. Main subject slightly above centre. The lower-left corner is plain, uncluttered background. Soft winter daylight from a side window. 35mm lens, f/4, low angle. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "open flames outside the heater, smoke, fireplace with logs, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft winter daylight from a side window.",
+      "camera": "35mm lens, f/4, low angle.",
+      "alt_text": "Gas heater being connected in a living room",
+      "badge_text": [
+        "Gas appliance installation",
+        "Cooktops, heaters and more"
+      ],
+      "check_before_use": "One hose from the wall fitting to the heater."
+    },
+    {
+      "id": "albion-park-01-first",
+      "page": "Albion Park location",
+      "section": "First section",
+      "file_name": "albion-park-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts replaces a brass garden tap on the brick wall of a single-storey family home, seen from behind. A green lawn, a timber paling fence and low green hills are in the soft background. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Clear morning light. 35mm lens, f/4, chest height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Clear morning light.",
+      "camera": "35mm lens, f/4, chest height.",
+      "alt_text": "Plumber replacing an outdoor tap at a brick home",
+      "check_before_use": "Hills are gentle and green. No recognisable landmark."
+    },
+    {
+      "id": "albion-park-02-wide",
+      "page": "Albion Park location",
+      "section": "First full-width section",
+      "file_name": "albion-park-02-wide.jpg",
+      "size": {
+        "width": 1450,
+        "height": 700,
+        "export_2x": "2900x1400"
+      },
+      "generate": {
+        "aspect_ratio": "16:9",
+        "then": "crop to 1450:700"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A single-storey brick-veneer home on a wide suburban block, with a plain white work ute in the driveway and a plumber carrying pipe towards the side gate, seen from behind at a distance. The roof is concrete tile, the lawn is slightly patchy, and green farmland hills rise behind the houses. Wide horizontal frame. Main subject right of centre, calm background on the left, nothing important near the top or bottom edge. Soft early-morning sun. 28mm lens, f/8, eye level from the footpath. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "signwriting on the vehicle, American mailbox, two-storey mansion, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Soft early-morning sun.",
+      "camera": "28mm lens, f/8, eye level from the footpath.",
+      "alt_text": "Plumber arriving at a suburban brick home near green hills",
+      "check_before_use": "Ute parked legally. Houses line up with the street."
+    },
+    {
+      "id": "shellharbour-01-first",
+      "page": "Shellharbour location",
+      "section": "First section",
+      "file_name": "shellharbour-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts services an outdoor shower tap on the rendered side wall of a coastal home, seen from behind. There is light salt corrosion on the old chrome fitting, sandy paving underfoot and coastal shrubs along the fence. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Bright coastal daylight with thin cloud. 35mm lens, f/5.6, chest height. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Bright coastal daylight with thin cloud.",
+      "camera": "35mm lens, f/5.6, chest height.",
+      "alt_text": "Plumber repairing an outdoor shower at a coastal home",
+      "check_before_use": "Shower pipe is fixed to the wall and connects to the tap."
+    },
+    {
+      "id": "shellharbour-02-wide",
+      "page": "Shellharbour location",
+      "section": "First full-width section",
+      "file_name": "shellharbour-02-wide.jpg",
+      "size": {
+        "width": 1450,
+        "height": 700,
+        "export_2x": "2900x1400"
+      },
+      "generate": {
+        "aspect_ratio": "16:9",
+        "then": "crop to 1450:700"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A street of low modern coastal homes with pale rendered walls, a plain white work ute at the kerb and a plumber unrolling a drain hose on the nature strip, seen from behind. Coastal banksia shrubs and dry grass are along the kerb, with a thin strip of ocean far in the distance. Wide horizontal frame. Main subject right of centre, calm background on the left, nothing important near the top or bottom edge. Clear morning light with sea haze. 28mm lens, f/8, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "signwriting on the vehicle, palm-lined resort, lighthouse, surfers, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Clear morning light with sea haze.",
+      "camera": "28mm lens, f/8, eye level.",
+      "alt_text": "Plumber working on a coastal suburban street",
+      "check_before_use": "Ocean is only a distant strip. No recognisable landmark."
+    },
+    {
+      "id": "dapto-01-first",
+      "page": "Dapto location",
+      "section": "First section",
+      "file_name": "dapto-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts kneels at the laundry trough of an older brick home, seen from the side with the face turned down, replacing a washing machine tap. The trough is stainless steel, the tiles are plain white and the painted cupboard is slightly chipped. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Daylight from a louvre window. 35mm lens, f/4, low angle. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Daylight from a louvre window.",
+      "camera": "35mm lens, f/4, low angle.",
+      "alt_text": "Plumber replacing a laundry tap in an older home",
+      "check_before_use": "Hot and cold taps are a matching pair."
+    },
+    {
+      "id": "dapto-02-wide",
+      "page": "Dapto location",
+      "section": "First full-width section",
+      "file_name": "dapto-02-wide.jpg",
+      "size": {
+        "width": 1450,
+        "height": 700,
+        "export_2x": "2900x1400"
+      },
+      "generate": {
+        "aspect_ratio": "16:9",
+        "then": "crop to 1450:700"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. The front yard of a 1970s red-brick home where a plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts works in a shallow, neat trench, seen from behind, laying a white PVC drain pipe. Turf is stacked on a tarp and safety barriers stand beside the trench. A line of forested escarpment is in the hazy background. Wide horizontal frame. Main subject right of centre, calm background on the left, nothing important near the top or bottom edge. Mid-morning light with soft cloud. 28mm lens, f/8, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "snow-capped mountains, deep unsupported trench, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Mid-morning light with soft cloud.",
+      "camera": "28mm lens, f/8, eye level.",
+      "alt_text": "Plumber laying drain pipe in front of a brick home",
+      "check_before_use": "Trench is shallow and straight. The escarpment is forested, not alpine."
+    },
+    {
+      "id": "wollongong-01-first",
+      "page": "Wollongong location",
+      "section": "First section",
+      "file_name": "wollongong-01-first.jpg",
+      "size": {
+        "width": 620,
+        "height": 690,
+        "export_2x": "1240x1380"
+      },
+      "generate": {
+        "aspect_ratio": "4:5",
+        "then": "crop to 620:690"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. A plumber in a plain royal-blue short-sleeve work polo with no logo and navy work shorts works on copper pipes in the service cupboard of a small apartment building, seen from behind, closing a lever valve. Four small water meters are mounted in a row on painted brickwork. The paint is scuffed and the concrete floor is swept. Vertical frame. Main subject in the middle of the frame, away from the left and right edges, so it survives a landscape crop. The lower-left corner is plain, darker background. Fluorescent ceiling light with daylight from the doorway. 28mm lens, f/4, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "tangled pipes, readable meter numbers, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Fluorescent ceiling light with daylight from the doorway.",
+      "camera": "28mm lens, f/4, eye level.",
+      "alt_text": "Plumber checking water valves in an apartment building",
+      "check_before_use": "Each meter has its own straight pipe in and out."
+    },
+    {
+      "id": "wollongong-02-wide",
+      "page": "Wollongong location",
+      "section": "First full-width section",
+      "file_name": "wollongong-02-wide.jpg",
+      "size": {
+        "width": 1450,
+        "height": 700,
+        "export_2x": "2900x1400"
+      },
+      "generate": {
+        "aspect_ratio": "16:9",
+        "then": "crop to 1450:700"
+      },
+      "prompt": "Realistic documentary photograph taken on a real job in suburban New South Wales, Australia. An older weatherboard cottage beside a low brick apartment block on a sloping street, with a plain white work ute out front and a plumber opening a footpath water meter box, seen from behind. There are overhead power lines and street trees. A steep forested escarpment rises behind the rooftops. Wide horizontal frame. Main subject right of centre, calm background on the left, nothing important near the top or bottom edge. Late-afternoon light, slightly warm. 35mm lens, f/8, eye level. Natural colour, true-to-life skin and metal, ordinary wear and dirt where work has happened, no retouching.",
+      "negative_prompt": "signwriting on the vehicle, snow-capped mountains, skyscrapers, lighthouse, readable text, logos, brand names, watermark, face looking at camera, posed smile, extra or fused fingers, hands merging into tools, pipes that lead nowhere or join impossibly, CGI or 3D render look, plastic skin, HDR glow, oversaturated colour, spotless showroom surfaces, glowing water, US-style fittings",
+      "style": "candid trade photography, unstaged, photorealistic",
+      "lighting": "Late-afternoon light, slightly warm.",
+      "camera": "35mm lens, f/8, eye level.",
+      "alt_text": "Plumber at a water meter on a street below the escarpment",
+      "check_before_use": "The escarpment is forested. No recognisable landmark."
+    }
+  ]
+}
