@@ -97,7 +97,7 @@ S('gas-leak-detection','Gas Leak Detection',{
  scene:'Small soap bubbles form around one brass nut where a copper gas pipe joins the outlet of a grey outdoor gas meter on a brick wall.',
  detail:'The pipe has a small lever valve with a yellow handle. The brass is dull and the brick wall is weathered. No hands are in the frame.',
  light:'Soft outdoor shade.',cam:'90mm macro lens, f/5.6, level with the joint.',no:['flame','smoke','visible gas cloud','sparks','large floating bubbles','water heater or tank','blue plastic valve cap','people'],
- alt:'Bubbles showing a gas leak at a brass pipe joint',badge:['Gas leak detection','Repairs by licensed gas fitters'],check:'Bubbles are a small cluster at the joint only.'});
+ alt:'Gas fitter tightening a pipe joint above a gas meter',badge:['Gas leak detection','Repairs by licensed gas fitters'],check:'Bubbles are a small cluster at the joint only.'});
 S('emergency-plumber','Emergency Plumber',{
  scene:`A plumber in ${UNI} and a head torch kneels on a wet concrete path at night, seen from behind, closing a brass stop tap at a front-garden water meter.`,
  detail:'Shallow water runs over the path and reflects a porch light. An open tool bag sits on dry ground.',

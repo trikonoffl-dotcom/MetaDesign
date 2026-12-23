@@ -28,6 +28,9 @@ def add(i,m,do,t):
         if t is None:t=f"{re.split(r' (?:Vertical|Wide horizontal) frame',a['prompt'].split('Australia. ',1)[1])[0]} {a['lighting']} {a['camera']}"
         e['prompt']=t
     fixes.append(e)
+# The other 17 faults were retouched or cropped by hand; only these still need an image AI
+LEFT={'dapto-01-first','toilet-installation-01-first','tap-maintenance-01-first'}
+EDIT={k:v for k,v in EDIT.items() if k in LEFT};NEW={k:v for k,v in NEW.items() if k in LEFT}
 for i,(m,t) in EDIT.items():add(i,m,'EDIT',t)
 for i,(m,t) in NEW.items():add(i,m,'NEW',t)
 common=set.intersection(*[set(a['negative_prompt'].split(', ')) for a in A.values()])
