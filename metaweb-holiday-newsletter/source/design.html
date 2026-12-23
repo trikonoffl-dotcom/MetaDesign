@@ -1,53 +1,64 @@
 <!doctype html><html><head><meta charset="utf-8"><title>MetaWeb newsletter artwork</title>
 <style>
-*{box-sizing:border-box;margin:0}body{width:600px;background:#2a0408;font-family:Inter,Arial,sans-serif;color:#fff}
+@font-face{font-family:Pac;src:url(pacifico-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:600px;background:#6d0815;font-family:Inter,Arial,sans-serif;color:#fff}
 section{position:relative;overflow:hidden}img{position:absolute;display:block}
-#hero{width:600px;height:704px;background:#2a0408}
-#hero .bg{left:-20px;top:-70px;width:640px;height:800px;object-fit:cover}
-#hero .fade{position:absolute;inset:auto 0 0;height:240px;background:linear-gradient(transparent,#2a0408 92%)}
 .glow{position:absolute;border-radius:50%}
-.glass{position:absolute;overflow:hidden;border-radius:28px;background:linear-gradient(135deg,rgba(255,225,225,.24),rgba(255,120,120,.08) 45%,rgba(255,130,80,.14));backdrop-filter:blur(16px) saturate(1.25);box-shadow:0 24px 50px rgba(12,0,2,.55),inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 26px rgba(255,190,190,.1)}
-.glass:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.2px;background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(255,190,190,.22) 38%,rgba(255,150,110,.18) 65%,rgba(255,170,120,.75));-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
-.sweep{position:absolute;top:-40px;bottom:-40px;left:0;width:90px;background:linear-gradient(90deg,transparent,rgba(255,240,235,.26),transparent);transform:translateX(-200px) skewX(-18deg)}
-.dot{position:absolute;border-radius:50%;background:#ffc9a0;box-shadow:0 0 7px 2px rgba(255,120,50,.75)}
-h1{font:700 57px/62px "Inter Display",Inter;letter-spacing:-1.4px}
-/* card pieces: these end in the flat card colour #4a0d18 so live text can follow */
-#gift{width:548px;height:270px;background:#4a0d18}
-.ic{width:176px;height:196px;background:#4a0d18}
+.glass{position:absolute;overflow:hidden;border-radius:28px;background:linear-gradient(135deg,rgba(255,225,225,.26),rgba(190,10,35,.34) 45%,rgba(255,110,60,.24));backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 20px 44px rgba(60,0,8,.5),inset 0 1px 0 rgba(255,255,255,.6),inset 0 0 26px rgba(255,190,190,.14)}
+.glass:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:linear-gradient(135deg,#fff,rgba(255,200,190,.3) 38%,rgba(255,170,120,.3) 65%,#ffd08a);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.sweep{position:absolute;top:-40px;bottom:-40px;left:0;width:90px;background:linear-gradient(90deg,transparent,rgba(255,240,235,.3),transparent);transform:translateX(-200px) skewX(-18deg)}
+.pac{font-family:Pac;font-weight:400;position:relative;filter:drop-shadow(0 3px 5px rgba(70,0,8,.65))}
+.gold{background:linear-gradient(#fff 22%,#ffe2a6 58%,#ffc35c 82%);-webkit-background-clip:text;color:transparent;padding:0 12px}
+.snow{position:absolute;border-radius:50%;background:#fff}
+.dot{position:absolute;border-radius:50%;background:radial-gradient(#fff,rgba(255,205,110,.75) 35%,transparent 70%)}
+#hero{width:600px;height:900px}
+#gift{width:548px;height:270px;background:#8c1122}
+#heading{width:600px;height:130px;background:#6d0815;text-align:center}
+.svc{width:548px;height:300px;background:#8c1122}
+.svc>img{width:548px;left:0;top:-4px}
+.svc .fade{position:absolute;inset:auto 0 0;height:46px;background:linear-gradient(transparent,#8c1122 96%)}
+.pill{left:20px;bottom:18px;border-radius:22px;padding:10px 20px;font:700 18px/22px Inter;box-shadow:0 8px 20px rgba(60,0,8,.45);background:linear-gradient(135deg,rgba(255,215,215,.3),rgba(165,8,30,.72) 40%,rgba(200,40,25,.68))}
+.pill span{position:relative}
+#closing{width:600px;height:480px}
 </style></head><body>
 <section id="hero">
- <img class="bg" src="../assets/01-hero-background.webp">
- <div class="glow" style="left:90px;top:150px;width:420px;height:420px;background:radial-gradient(rgba(255,70,40,.42),transparent 68%)"></div>
- <div class="fade"></div>
- <img src="../assets/logo.png" style="left:212px;top:12px;width:176px">
- <img id="flake" src="../assets/04-glass-snowflake.png" style="left:38px;top:118px;width:104px">
- <img id="star2" src="../assets/03-glass-star.png" style="left:52px;top:404px;width:62px;transform:rotate(-24deg);filter:blur(1.4px)">
- <img id="star" src="../assets/03-glass-star.png" style="left:492px;top:116px;width:82px">
- <img id="flake2" src="../assets/04-glass-snowflake.png" style="left:496px;top:392px;width:66px;filter:blur(1.4px)">
- <img id="bauble" src="../assets/02-glass-bauble.png" style="left:90px;top:98px;width:420px">
- <div class="glass" style="left:36px;top:462px;width:528px;height:188px;text-align:center;padding-top:38px">
+ <img src="../assets/10-hero-scene.webp" style="left:-46px;top:0;width:692px">
+ <div style="position:absolute;left:0;right:0;top:690px;height:210px;background:linear-gradient(transparent,#6d0815 76%)"></div>
+ <div id="snowback"></div>
+ <img src="../assets/12-garland-top.png" style="left:-8px;top:-12px;width:616px">
+ <div id="lights"></div>
+ <img id="santa" src="../assets/11-santa-sleigh.png" style="left:62px;top:194px;width:476px;filter:drop-shadow(0 18px 18px rgba(80,0,8,.5))">
+ <div id="snowfront"></div>
+ <img src="../assets/logo.png" style="left:205px;top:120px;width:190px">
+ <div class="glass" style="left:30px;top:680px;width:540px;height:182px;text-align:center;box-shadow:0 8px 22px rgba(60,0,8,.45),inset 0 1px 0 rgba(255,255,255,.6)">
   <div class="sweep" id="sweep"></div>
-  <h1 style="position:relative;text-shadow:0 2px 14px rgba(40,0,5,.55)">Happy Holidays</h1>
-  <p style="position:relative;margin-top:12px;font:500 23px/32px Inter;color:#ffe9e4;text-shadow:0 1px 8px rgba(40,0,5,.7)">Thank you for growing with us</p></div>
+  <div class="pac gold" style="font-size:63px;line-height:112px;margin-top:6px">Happy Holidays</div>
+  <p style="position:relative;font:600 23px/32px Inter;text-shadow:0 1px 6px rgba(70,0,8,.8)">Thank you for growing with us</p></div>
 </section>
 <section id="gift">
- <div class="glow" style="left:-70px;top:-130px;width:380px;height:340px;background:radial-gradient(rgba(214,48,66,.75),transparent 68%)"></div>
- <div class="glow" style="left:300px;top:-60px;width:360px;height:300px;background:radial-gradient(rgba(240,90,39,.5),transparent 68%)"></div>
- <div style="position:absolute;inset:0;background:linear-gradient(118deg,rgba(255,255,255,.2) 0,rgba(255,255,255,.05) 30%,transparent 30.4%,transparent 56%,rgba(255,255,255,.06) 56.4%,transparent 78%)"></div>
- <div style="position:absolute;inset:0;background:linear-gradient(transparent 45%,#4a0d18 97%)"></div>
- <img src="../assets/03-glass-star.png" style="left:92px;top:58px;width:58px;transform:rotate(-14deg);filter:blur(.7px)">
- <img src="../assets/04-glass-snowflake.png" style="left:404px;top:44px;width:70px">
- <img src="../assets/08-glass-gift.png" style="left:163px;top:26px;width:222px;filter:drop-shadow(0 14px 20px rgba(20,0,4,.55))">
+ <div class="glow" style="left:-70px;top:-130px;width:400px;height:360px;background:radial-gradient(rgba(255,70,70,.8),transparent 68%)"></div>
+ <div class="glow" style="left:290px;top:-70px;width:380px;height:330px;background:radial-gradient(rgba(255,120,50,.65),transparent 68%)"></div>
+ <div style="position:absolute;inset:0;background:linear-gradient(118deg,rgba(255,255,255,.26) 0,rgba(255,255,255,.06) 30%,transparent 30.4%,transparent 56%,rgba(255,255,255,.09) 56.4%,transparent 78%)"></div>
+ <div style="position:absolute;inset:0;background:linear-gradient(transparent 50%,#8c1122 98%)"></div>
+ <img src="../assets/02-glass-bauble.png" style="left:52px;top:-6px;width:132px">
+ <img src="../assets/03-glass-star.png" style="left:386px;top:132px;width:62px;transform:rotate(14deg)">
+ <img src="../assets/04-glass-snowflake.png" style="left:404px;top:20px;width:100px">
+ <img src="../assets/08-glass-gift.png" style="left:158px;top:22px;width:232px;filter:drop-shadow(0 14px 18px rgba(60,0,8,.55))">
 </section>
-<section class="ic" id="search"><img src="../assets/05-icon-search.png" style="left:25px;top:30px;width:130px"></section>
-<section class="ic" id="website"><img src="../assets/06-icon-website.png" style="left:21px;top:36px;width:134px"></section>
-<section class="ic" id="voice"><img src="../assets/07-icon-voice.png" style="left:24px;top:33px;width:130px"></section>
-<section id="closing" style="width:600px;height:330px;background:#2a0408">
- <img src="../assets/09-closing-landscape.webp" style="left:-30px;top:0;width:660px">
- <div id="stars"></div>
- <div style="position:absolute;inset:0;background:linear-gradient(#2a0408,transparent 22%,transparent 82%,#22010a00 82%,#220106 99%)"></div>
- <h1 style="position:absolute;left:0;right:0;top:20px;text-align:center;font-size:42px;line-height:50px;text-shadow:0 2px 12px #2a0408">See you in 2027</h1>
+<section id="heading">
+ <img src="../assets/03-glass-star.png" style="left:24px;top:34px;width:58px;transform:rotate(-12deg)">
+ <img src="../assets/04-glass-snowflake.png" style="left:516px;top:32px;width:62px">
+ <div class="pac gold" style="font-size:40px;line-height:80px;margin-top:22px">Ready to grow in 2027?</div>
 </section>
-<script>
-for(const s of document.querySelectorAll('.ic'))s.insertAdjacentHTML('afterbegin','<div class="glow" style="left:2px;top:12px;width:172px;height:172px;background:radial-gradient(rgba(232,60,50,.6),transparent 70%)"></div>')
-</script></body></html>
+<section class="svc" id="search"><img src="../assets/13-service-search.webp"><div class="fade"></div><div class="glass pill"><span>SEO and AI search</span></div></section>
+<section class="svc" id="website"><img src="../assets/14-service-website.webp"><div class="fade"></div><div class="glass pill"><span>Websites, stores and apps</span></div></section>
+<section class="svc" id="ads"><img src="../assets/15-service-social-ads.webp"><div class="fade"></div><div class="glass pill"><span>Google and social ads</span></div></section>
+<section class="svc" id="voice"><img src="../assets/16-service-voice.webp"><div class="fade"></div><div class="glass pill"><span>AI Voice Agent</span></div></section>
+<section id="closing">
+ <img src="../assets/10-hero-scene.webp" style="left:-60px;top:-470px;width:760px">
+ <div style="position:absolute;inset:0;background:linear-gradient(#6d0815,transparent 24%,transparent 86%,#4c040e 99%)"></div>
+ <div id="snowclose"></div>
+ <div class="glass" style="left:26px;top:96px;width:290px;height:200px;text-align:center;background:linear-gradient(135deg,rgba(255,205,205,.3),rgba(165,8,30,.72) 40%,rgba(200,40,25,.66))"><div class="sweep" id="sweep2"></div><div style="margin-top:18px"><div class="pac gold" style="font-size:50px;line-height:78px">See you</div><div class="pac gold" style="font-size:50px;line-height:78px">in 2027</div></div></div>
+ <img id="santa2" src="../assets/17-santa-closing.png" style="left:270px;top:44px;width:322px;transform-origin:50% 100%;filter:drop-shadow(0 12px 12px rgba(60,0,8,.5))">
+</section>
+</body></html>
