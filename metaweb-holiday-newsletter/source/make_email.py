@@ -5,13 +5,6 @@ F="font-family:Arial,Helvetica,sans-serif;"
 CARD="background-color:#8c1122;border:1px solid #d9606a;border-top-color:#ffd0c4;border-left-color:#f59a94;border-radius:24px;border-collapse:separate;overflow:hidden;"
 def nb(s): a,b=s.rsplit(' ',1); return a+'&nbsp;'+b
 def p(t,m=16): return f'<p style="margin:0 0 {m}px;font-size:17px;line-height:27px;color:#ffeceb;">{nb(t)}</p>'
-SVC={'13':('search','SEO and AI search'),'14':('website','Websites, stores and apps'),'15':('ads','Google and social ads'),'16':('voice','AI Voice Agent')}
-def card(x):
-    n,alt=SVC[x['image'][:2]]
-    return f'''<tr><td class="sp" style="padding:0 25px 24px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#8c1122" style="{CARD}">
-<tr><td style="{F}font-size:18px;color:#ffffff;"><img class="full" src="images/{n}.jpg" width="548" alt="{alt}" style="display:block;width:548px;height:auto;"></td></tr>
-<tr><td class="ct" bgcolor="#8c1122" style="padding:12px 28px 28px;background-color:#8c1122;{F}"><h3 style="margin:0 0 8px;font-size:25px;line-height:31px;font-weight:bold;color:#ffffff;">{x["title"]}</h3><p style="margin:0;font-size:17px;line-height:26px;color:#ffeceb;">{nb(x["text"])}</p></td></tr></table></td></tr>
-'''
 def build(anim):
     h,z=('hero.gif','closing.gif') if anim else ('hero.jpg','closing.jpg')
     img=lambda n,w,alt:f'<img class="full" src="images/{n}" width="{w}" alt="{alt}" style="display:block;width:{w}px;height:auto;">'
@@ -47,11 +40,7 @@ img{{display:block;border:0;line-height:0}}
 <tr><td class="msg" align="center" bgcolor="#8c1122" style="padding:12px 44px 34px;background-color:#8c1122;{F}"><h2 style="margin:0 0 14px;font-size:27px;line-height:34px;font-weight:bold;color:#ffffff;">{c["greeting"]}</h2>
 {p(c["message"][0])}
 {p(c["message"][1],0)}</td></tr></table></td></tr>
-<tr><td style="{F}font-size:27px;font-weight:bold;color:#ffffff;text-align:center;padding:0 0 12px;">{img("heading.jpg",600,c["section_heading"])}</td></tr>
-{"".join(card(x) for x in c["cards"])}<tr><td class="msg" align="center" style="padding:20px 50px 44px;{F}">
-{p(c["call_to_action"]["text"],22)}
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#ffc24b" style="background-color:#ffc24b;border-radius:30px;"><a href="{c["call_to_action"]["button_link"]}" style="display:inline-block;padding:16px 38px;{F}font-size:18px;line-height:24px;font-weight:bold;color:#4a0610;text-decoration:none;">{c["call_to_action"]["button_label"]}</a></td></tr></table></td></tr>
-<tr><td class="msg" align="center" style="padding:0 50px 26px;{F}">
+<tr><td class="msg" align="center" style="padding:22px 50px 26px;{F}">
 {p(c["closing"].replace(" See you in 2027.",""))}
 <p style="margin:0;font-size:17px;line-height:27px;color:#ffeceb;">Warm wishes,<br><strong style="color:#ffffff;">The MetaWeb team</strong></p></td></tr>
 <tr><td style="{F}font-size:24px;color:#ffffff;text-align:center;">{img(z,600,"See you in 2027")}</td></tr>
@@ -72,4 +61,4 @@ for anim,f in((0,'metaweb-holiday-newsletter'),(1,'metaweb-holiday-newsletter-an
     e='gif' if anim else 'jpg'
     with zipfile.ZipFile(f'{R}/exports/{f}.zip','w',8) as z:
         z.writestr('index.html',t)
-        for n in('hero.'+e,'gift.jpg','heading.jpg','search.jpg','website.jpg','ads.jpg','voice.jpg','closing.'+e): z.write(f'{R}/images/{n}','images/'+n)
+        for n in('hero.'+e,'gift.jpg','closing.'+e): z.write(f'{R}/images/{n}','images/'+n)

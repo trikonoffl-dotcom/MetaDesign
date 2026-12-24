@@ -34,42 +34,14 @@
   "animation": "Santa's sleigh glides gently, snow falls, fairy lights twinkle and light sweeps over the glass.",
   "copy": {
     "subject_line": "Thank you for a great year, from all of us at MetaWeb",
-    "preview_text": "Warm holiday wishes, and four ideas for 2027.",
+    "preview_text": "Warm holiday wishes from our team to yours.",
     "headline": "Happy Holidays",
     "sub_headline": "Thank you for growing with us",
     "greeting": "To our customers",
     "message": [
-      "Thank you for trusting MetaWeb with your business this year. Every campaign, website and idea we worked on together started with that trust, and we don't take it for granted.",
+      "Thank you for trusting MetaWeb with your business this year. Everything we worked on together started with that trust, and we don't take it for granted.",
       "We hope the break gives you time to switch off and enjoy good company."
     ],
-    "section_heading": "Ready to grow in 2027?",
-    "cards": [
-      {
-        "image": "13-service-search.png",
-        "title": "Be found first",
-        "text": "More people now ask AI tools as well as Google. SEO and Answer Engine Optimisation help your business show up in both."
-      },
-      {
-        "image": "14-service-website.png",
-        "title": "A website that works harder",
-        "text": "Start the year with a site that is fast, clear and easy to use on a phone. We design and build websites, online stores and apps."
-      },
-      {
-        "image": "15-service-social-ads.png",
-        "title": "Reach more customers",
-        "text": "Google, Facebook and Instagram ads put your business in front of people who are ready to buy."
-      },
-      {
-        "image": "16-service-voice.png",
-        "title": "Answer every enquiry",
-        "text": "An AI Voice Agent can take calls after hours, answer common questions and pass the rest to your team."
-      }
-    ],
-    "call_to_action": {
-      "text": "Want to talk about your plans for 2027? Just reply to this email.",
-      "button_label": "Plan your 2027",
-      "button_link": "https://metaweb.com.au/contact-us/"
-    },
     "holiday_hours": "Our office closes on [CLOSING DATE] and reopens on [REOPENING DATE].",
     "closing": "We wish you, your team and your families a safe and happy holiday season. See you in 2027.",
     "sign_off": "Warm wishes, the MetaWeb team",
