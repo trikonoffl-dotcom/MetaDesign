@@ -16,7 +16,7 @@ const root = path.join(__dirname, '..'), out = n => path.join(root, 'images', n)
         closing(t) { fall(e, t); $('santa2').style.transform = `rotate(${(1.3 * S(t)).toFixed(2)}deg)`; sweep('sweep2', t, 290); } }; pose.hero(0); pose.closing(0); });
     return p; };
   const p = await open(2);
-  for (const n of ['hero', 'gift', 'heading', 'search', 'website', 'ads', 'voice', 'closing']) await p.locator('#' + n).screenshot({ path: out(n + '.jpg'), type: 'jpeg', quality: 86 });
+  for (const n of ['hero', 'gift', 'heading', 'search', 'website', 'ads', 'voice', 'video', 'closing']) await p.locator('#' + n).screenshot({ path: out(n + '.jpg'), type: 'jpeg', quality: 86 });
   if (process.argv[2] !== 'still') { const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'mw-'));
     await Promise.all([['hero', 24, 1.25, 8], ['closing', 20, 1.25, 7]].map(async ([id, frames, scale, fps]) => { const q = await open(scale);
       for (let f = 0; f < frames; f++) { await q.evaluate(([i, t]) => pose[i](t), [id, f / frames]); await q.locator('#' + id).screenshot({ path: path.join(tmp, `${id}-${String(f).padStart(3, '0')}.png`) }); }

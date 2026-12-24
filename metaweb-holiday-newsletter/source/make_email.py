@@ -40,6 +40,11 @@ img{{display:block;border:0;line-height:0}}
 <tr><td class="msg" align="center" bgcolor="#8c1122" style="padding:12px 44px 34px;background-color:#8c1122;{F}"><h2 style="margin:0 0 14px;font-size:27px;line-height:34px;font-weight:bold;color:#ffffff;">{c["greeting"]}</h2>
 {p(c["message"][0])}
 {p(c["message"][1],0)}</td></tr></table></td></tr>
+<tr><td class="sp" style="padding:8px 25px 18px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#8c1122" style="{CARD}">
+<tr><td style="{F}font-size:18px;color:#ffffff;text-align:center;"><a href="{c["video"]["link"]}" target="_blank" style="color:#ffffff;text-decoration:none;">{img("video.jpg",548,"Play our Merry Christmas video")}</a></td></tr>
+<tr><td class="msg" align="center" bgcolor="#8c1122" style="padding:12px 44px 34px;background-color:#8c1122;{F}"><h2 style="margin:0 0 10px;font-size:25px;line-height:32px;font-weight:bold;color:#ffffff;">{c["video"]["title"]}</h2>
+{p(c["video"]["text"],20)}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#ffc24b" style="background-color:#ffc24b;border-radius:30px;"><a href="{c["video"]["link"]}" target="_blank" style="display:inline-block;padding:15px 36px;{F}font-size:18px;line-height:24px;font-weight:bold;color:#4a0610;text-decoration:none;">{c["video"]["button"]}</a></td></tr></table></td></tr></table></td></tr>
 <tr><td class="msg" align="center" style="padding:22px 50px 26px;{F}">
 {p(c["closing"].replace(" See you in 2027.",""))}
 <p style="margin:0;font-size:17px;line-height:27px;color:#ffeceb;">Warm wishes,<br><strong style="color:#ffffff;">The MetaWeb team</strong></p></td></tr>
@@ -61,4 +66,4 @@ for anim,f in((0,'metaweb-holiday-newsletter'),(1,'metaweb-holiday-newsletter-an
     e='gif' if anim else 'jpg'
     with zipfile.ZipFile(f'{R}/exports/{f}.zip','w',8) as z:
         z.writestr('index.html',t)
-        for n in('hero.'+e,'gift.jpg','closing.'+e): z.write(f'{R}/images/{n}','images/'+n)
+        for n in('hero.'+e,'gift.jpg','video.jpg','closing.'+e): z.write(f'{R}/images/{n}','images/'+n)

@@ -50,7 +50,13 @@
       "MetaWeb<br>\nunit 12/5 Meridian Pl, Bella Vista<br>Australia",
       "1300 262 987 | metaweb.com.au",
       "Unsubscribe"
-    ]
+    ],
+    "video": {
+      "title": "A Christmas message from our team",
+      "text": "Take 30 seconds to watch our festive video.",
+      "button": "Watch the video",
+      "link": "https://www.instagram.com/metaweb.au/reel/DhUy4-3y4C8/"
+    }
   },
   "assets": [
     {
